@@ -12,6 +12,7 @@
 
 ## Status
 <p>Repository has been created</p>
+<p>Develop branch has been created and set as main branch</p>
 <p>Created rules for:</p>
 * [Git workflow](../wiki/git-workflow)
 * [Git release procedure](../wiki/git-release-procedure)
