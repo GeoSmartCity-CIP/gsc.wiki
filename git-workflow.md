@@ -102,7 +102,7 @@ If no conflicts, or after the conflicts are resolved, you are done and can run `
 
 Make sure remote branch is up to date with `git push`.
 
-Go to the [adaptive3 repo](https://github.com/avinet/adaptive3). On the top of the front page, it will list your recent branches with the option to compare and pull request. This will automatically set up the pull request to 'develop'. Write a meaningful title (this will occur in a commit message), some further details in the description (use @ mentions to ask for review) and see that the diff is as expected (doesn't contain others' commits or changes not part of the feature). When happy, hit 'Send pull request'.
+Go to the [GeoSmartCity repo](https://github.com/GeoSmartCity-CIP/gsc). On the top of the front page, it will list your recent branches with the option to compare and pull request. This will automatically set up the pull request to 'develop'. Write a meaningful title (this will occur in a commit message), some further details in the description (use @ mentions to ask for review) and see that the diff is as expected (doesn't contain others' commits or changes not part of the feature). When happy, hit 'Send pull request'.
 
 ## Review a pull request
 
