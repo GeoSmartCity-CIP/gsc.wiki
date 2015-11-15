@@ -4,4 +4,4 @@ Welcome to the geosmartcity wiki!
 * [[Github-workflow]
 
 ## Organization info
-* [[Tasks]]
+* [[List-of-tasks-and-responsible-partner]]
