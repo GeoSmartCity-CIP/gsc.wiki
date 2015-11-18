@@ -38,10 +38,12 @@ This will result in a merge commit on the master branch.
 
 ## Merge fixes into develop
 
-    git checkout release-1.0
-    git push -u origin release-1.0
+    git checkout develop
+    git merge release-1.0
+    git commit
+    git push
 
-Cherry pick any applicable bug fixing commits on the release branch onto a new branch based on develop. Create a new PR on this branch.
+Changes in release branch must be merged into develop branch
 
 ## Delete release branch
 
