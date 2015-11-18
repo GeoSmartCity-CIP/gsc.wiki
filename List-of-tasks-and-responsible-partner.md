@@ -22,6 +22,7 @@
                 <p>GISIG sets up domain point to IP</p>
                 <p>SINERGIS installs running virtual machine</p>
                 <p>Can make decision on permanent hosting later</p>
+            <td>Done (installation, hosting)</td>
             </td>
             <td></td>
         </tr>
@@ -33,13 +34,14 @@
         <tr>
             <td><a href="task-create-app-data-model">Create application data model</a></td>
             <td>See item 3 below</td>
+            <td>In progress</td>
             <td></td>
         </tr>
         <tr>
             <td><a href="task-install-basic-apps">Install basic applications</a></td>
             <td>
                 <p>SINERGIS to install and configure</p>
-                <p>TRACASA, to support other technical partners on Docker.</p>
+                <p>TRACASA, to support other technical partners on Docker or other</p>
             </td>
             <td></td>
         </tr>
