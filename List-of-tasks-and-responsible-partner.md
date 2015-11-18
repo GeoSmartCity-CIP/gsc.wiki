@@ -13,6 +13,7 @@
         <tr>
             <td><a href="task-create-virtual-machine-image">Create a virtual machine image</a></td>
             <td>SINERGIS</td>
+            <td>Done</td>
             <td></td>
         </tr>
         <tr>
@@ -37,7 +38,7 @@
         <tr>
             <td><a href="task-install-basic-apps">Install basic applications</a></td>
             <td>
-                <p>SINERGIS to installa and configure.</p>
+                <p>SINERGIS to install and configure</p>
                 <p>TRACASA, to support other technical partners on Docker.</p>
             </td>
             <td></td>
@@ -45,11 +46,13 @@
         <tr>
             <td><a href="task-develop-app-data-model">Develop application data model</a></td>
             <td>AVINET, SINERGIS</td>
+            <td>To be done</td>
             <td></td>
         </tr>
         <tr>
             <td><a href="task-preload-datasets">Preload datasets</a></td>
             <td>AVINET, SINERGIS, TUAS, UDG</td>
+            <td>In progress</td>
             <td></td>
         </tr>
         <tr>
