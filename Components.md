@@ -43,10 +43,6 @@ Extensions:
 
 ### OpenTripPlanner
 
-### GTFS
-
-### OpenStreetMap
-
 ### Geopackage
 
 ### ARML
@@ -58,5 +54,5 @@ Extensions:
 
 ### gsc-routing
 
-### 
+### gsc-wps
 
