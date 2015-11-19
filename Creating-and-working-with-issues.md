@@ -1,4 +1,4 @@
-# Creating and working with issues
+This document describes the workflow for working on repositories where two or more developer commit code to the project. You make skip this workflow for projects where you are the only developer.
 
 ## Create issue
 
