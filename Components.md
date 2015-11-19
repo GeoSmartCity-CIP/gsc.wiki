@@ -1,0 +1,1 @@
+![](https://raw.githubusercontent.com/GeoSmartCity-CIP/gsc/develop/docs/gsc-components.png)
