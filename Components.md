@@ -3,6 +3,8 @@
 
 # Repositories
 
+> WARN: Each repository should have a brief description, the technologies involved and or the plugins or extensions made if relevant.
+
 ## Core components
 
 ###gsc
