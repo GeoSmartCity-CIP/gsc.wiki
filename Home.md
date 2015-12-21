@@ -9,3 +9,6 @@ Welcome to the geosmartcity wiki!
 
 ## Organization info
 * [List of tasks and responsible partners](../wiki/List-of-tasks-and-responsible-partner)
+
+## GeoSmartCity web url
+http://hub.geosmartcity.eu/
