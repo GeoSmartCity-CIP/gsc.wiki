@@ -9,6 +9,8 @@ The list of avaliable services include:
 5. Get preferences
 6. Delete preferences
 
+Test service page: http://hub.geosmartcity.eu/routing-preferences/testService.jsp
+
 ## Save itinerary
 
 This service allows to save an itinerary into the database. This itinerary will be the json text provided as a response by the OTP service enriched by some more information.
