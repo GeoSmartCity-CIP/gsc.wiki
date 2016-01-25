@@ -1,6 +1,7 @@
 Welcome to the geosmartcity wiki!
 
 ## Developer info
+* [Working with repositories](../wiki/gsc-repositories)
 * [Git workflow](../wiki/git-workflow)
 * [Release procedure](../wiki/git-release-procedure)
 * [Components](../wiki/Components)
