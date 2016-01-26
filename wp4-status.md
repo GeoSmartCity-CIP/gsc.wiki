@@ -1,0 +1,33 @@
+# WP4 Status
+
+## General issues
+
+* [Repository conventions to be adopted](../wiki/gsc-repositories). Please read the previous link to understand how **alpha**. **beta** and **rc** is understood.
+
+## Green energy
+* 3.1.1 Building "on-site" data quality check. **On development. Beta version**
+* 3.1.2 Estimation of energy performance of buildings. **On development. Alpha version**
+* 3.1.3 Buildings CO2 emissions estimation. **On research**
+* 3.1.4 Heat consumption dashboard. **On research**
+* 3.1.5 Green energy report. **On research**
+* 3.1.6 Green energy report. **On research**
+* 3.1.8 Solar potential calculation. **On research**
+* 3.1.9 Zero-balance layer. **On research**
+* 3.1.10 Multilingual Address Geocoding. **Releasing. RC version**
+* 3.1.11 Green preferences and routing. **Releasing. RC version**
+* 3.1.12 Next departure time. **Releasing. RC version**
+* 3.1.13 Drive to park. **Releasing. RC version**
+* 3.1.14 OpenStreetMap editing. **Releasing. RC version**
+
+
+## Underground
+
+* 3.2.3 [Geo crowd-sensing platform](https://github.com/GeoSmartCity-CIP/crowd-sourcing). **On development. Beta version**
+* 3.2.4 Field work verification and correction of underground database information. **Not started**
+* 3.2.5 Creation and sharing of personalized maps by adding layers from different sources. **Dismissed**
+* 3.2.6 Field work orientation through augmented-reality and POIs. **On research**
+* 3.2.7 Analysis of interaction between environmental hazards and underground networks. **Dismissed**
+* 3.2.8 Tracing of sewage network. **On research**
+* 3.2.9 Use of GIS and SCADA information for water networks planning. **On development. Beta version**
+* 3.2.10 Use of GIS and SCADA information for water networks planning. **On development. Beta version**
+
