@@ -15,7 +15,7 @@
 * 3.1.9 Zero-balance layer. **On research**
 * 3.1.10 Multilingual Address Geocoding. **Releasing. RC version**
 * 3.1.11 Green preferences and routing. **Releasing. RC version**
-* 3.1.12 Next departure time. **Releasing. RC version**
+* 3.1.12 Next departure time. **On development. Alpha version**
 * 3.1.13 Drive to park. **Releasing. RC version**
 * 3.1.14 OpenStreetMap editing. **Releasing. RC version**
 
