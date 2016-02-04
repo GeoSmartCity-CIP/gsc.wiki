@@ -13,17 +13,18 @@
 * 3.1.5 Green energy report. **On research**
 * 3.1.6 Upload of future buildings dataset. **On research**
 * 3.1.8 Solar potential calculation. **On research**
- * development starting on Feb 8th (SGIS)
+ * development starting on Feb 4th (SGIS)
 * 3.1.9 Zero-balance layer. **On research**
  * development starting on Feb 8th (SGIS)
 * 3.1.10 Multilingual Address Geocoding. **Releasing. RC version**
  * development completed (EPSGR), service to be deployed on hub.geosmartcity (EPSGR with SGIS support)
 * 3.1.11 Green preferences and routing. **Releasing. RC version** 
- * realeased http://hub.geosmartcity.eu/routing-preferences/testService.jsp and https://github.com/GeoSmartCity-CIP/gsc/wiki/Routing-Preferences
+ * realeased [testPage](http://hub.geosmartcity.eu/routing-preferences/testService.jsp) and [wiki](https://github.com/GeoSmartCity-CIP/gsc/wiki/Routing-Preferences)
  * testing phase by TUAS to be planned (call on Feb 4th)
-* 3.1.12 Next departure time. **On development. Alpha version**
+* 3.1.12 Next departure time. **Releasing. RC version** 
+ * see [wiki](https://github.com/GeoSmartCity-CIP/gsc-opentripplanner/wiki/GSC---Next-departure-time)
 * 3.1.13 Drive to park. **Releasing. RC version** 
- * see http://hub.geosmartcity.eu/opentripplanner/ and https://github.com/GeoSmartCity-CIP/gsc-opentripplanner/wiki/GSC-Drive-to-park
+ * see [testPage](http://hub.geosmartcity.eu/opentripplanner/) and [wiki](https://github.com/GeoSmartCity-CIP/gsc-opentripplanner/wiki/GSC-Drive-to-park)
  * testing phase by TUAS to be planned (call on Feb 4th)
 * 3.1.14 OpenStreetMap editing. **On research**
  * export to .OSM format (service to be started in March)
