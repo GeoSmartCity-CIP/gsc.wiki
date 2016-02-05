@@ -16,10 +16,19 @@ The estimation of the energy neeeded at building level will be performed using t
  * 1 : standard
  * 2 : advance
 If this field is not edited all building use the standard refurbihment
-* **residential**:  name of the attribute that indicates whether the building is residential
+* **residential**:  name of the attribute that indicates whether the building is residential. 
+If this field is not edited all building is considered as residential 
 * **id**: field that indicate a key to add at the layer that will be generate. 
 
-
+As result of the computation a FeatureCollection is returned. it contatis the following main properies:
+* **epe** 
+* **api**
+* **epht**
+* **uRoof**
+* **uFloor**
+* **uWall**
+* **uWind**
+* **deltaUbridge**
 
 ## Tecnology used
 
