@@ -35,8 +35,7 @@
 * 3.2.3 [Geo crowd-sensing platform](https://github.com/GeoSmartCity-CIP/crowd-sourcing). **On development. Beta version**
 * 3.2.4 Field work verification and correction of underground database information. **Not started**
 * 3.2.5 Creation and sharing of personalized maps by adding layers from different sources. **Dismissed**
-* 3.2.6 Field work orientation through augmented-reality and POIs. **On research**
-  * Current vision: transform from GML to ARML through XSLT transforms and serve trough WFS.
+* 3.2.6 Field work orientation through [augmented-reality](https://github.com/GeoSmartCity-CIP/gsc-ar) and POIs. **On research**
 * 3.2.7 Analysis of interaction between environmental hazards and underground networks. **Dismissed**
 * 3.2.8 Tracing of sewage network. **On research**
   * Current vision: WPS using GraphT on the backend to perform network traversing.
