@@ -21,21 +21,35 @@ If this field is not edited all building is considered as residential
 * **id**: field that indicate a key to add at the layer that will be generate. 
 
 As result of the computation a FeatureCollection is returned. it contatis the following main properies:
-* **epe** 
-* **api**
-* **epht**
-* **uRoof**
-* **uFloor**
-* **uWall**
-* **uWind**
-* **deltaUbridge**
+* **epe** : 
+* **epi** : 
+* **epht** : 
+* **uRoof** : 
+* **uFloor** : 
+* **uWall** : 
+* **uWind** : 
+* **deltaUbridge** : 
 
-## Tecnology used
+
+## How use the service
+
 
 
 
 
 
 ## Test case
+A simpler way to test the service can be the wps demo service that is provided by geoserver, at the following addressed:
+http://hub.geosmartcity.eu/geoserver/web/?wicket:bookmarkablePage=:org.geoserver.wps.web.WPSRequestBuilder. 
 
-## How use the service
+Simple layer is stored on the geoserver: "test:ferrra_centro" and can be used as map  layer. The climatic zone that is refered by the layer is "it_mid". Other information are : 
+* begin = begin 
+* end = end 
+* height = height_val
+* floors  = floors
+* aveFloor  = ave_floor
+* refurbihment = refurbishm
+* residential = residential
+* id = gid
+
+
