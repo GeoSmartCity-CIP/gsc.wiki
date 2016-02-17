@@ -29,7 +29,7 @@
         <tr>
             <td><a href="task-provide-access">Provide access</a></td>
             <td>Two parties need access. Otherwise, deployment, release will be coordinated through SINERGIS</td>
-            <td></td>
+            <td>In progress</td>
         </tr>
         <tr>
             <td><a href="task-create-app-data-model">Create application data model</a></td>
@@ -43,7 +43,7 @@
                 <p>SINERGIS to install and configure</p>
                 <p>TRACASA, to support other technical partners on Docker or other</p>
             </td>
-            <td></td>
+            <td>In progress</td>
         </tr>
         <tr>
             <td><a href="task-develop-app-data-model">Develop application data model</a></td>
