@@ -39,94 +39,9 @@ Typical items:
 * **lint** config
 * **project** config
 
-## Java-specific conventions
-
-### Naming conventions
-We use standard conventions 
-
-**Packages:** 
-The prefix of a unique package name is always written in all-lowercase ASCII letters and should be one of the top-level domain names, currently com, edu, gov, mil, net, org, or one of the English two-letter codes identifying countries as specified in ISO Standard 3166, 1981.
-Subsequent components of the package name vary according to an organization's own internal naming conventions. Such conventions might specify that certain directory name components be division, department, project, machine, or login names. Ex: com.sun.eng
-
-**Classes:**
-Class names should be nouns, in mixed case with the first letter of each internal word capitalized. Try to keep your class names simple and descriptive. Use whole words-avoid acronyms and abbreviations (unless the abbreviation is much more widely used than the long form, such as URL or HTML). Ex: class Raster; 
-
-**Interfaces:**
-Interface names should be capitalized like class names. Ex: interface RasterDelegate; 
-
-**Methods:**
-Methods should be verbs, in mixed case with the first letter lowercase, with the first letter of each internal word capitalized. Ex: runFast(); 
-
-**Variables:**
-Except for variables, all instance, class, and class constants are in mixed case with a lowercase first letter. Internal words start with capital letters. Variable names should not start with underscore _ or dollar sign $ characters, even though both are allowed.
-Variable names should be short yet meaningful. The choice of a variable name should be mnemonic- that is, designed to indicate to the casual observer the intent of its use. One-character variable names should be avoided except for temporary "throwaway" variables. Common names for temporary variables are i, j, k, m, and n for integers; c, d, and e for characters. Ex: int i; char c;
-
-**Constants:**
-The names of variables declared class constants and of ANSI constants should be all uppercase with words separated by underscores ("_"). (ANSI constants should be avoided, for ease of debugging.). Ex: static final int MIN_WIDTH = 4;
-
-## Javascript-specific conventions
-
-### JavaScript Coding Conventions 
-We use W3schools code conventions:
-
-Coding conventions are style guidelines for programming. They typically cover:
-
-* Naming and declaration rules for variables and functions.
-* Rules for the use of white space, indentation, and comments.
-* Programming practices and principles
-
-Coding conventions secure quality:
-
-* Improves code readability
-* Make code maintenance easier
-
-**Variable Names:**
-* We use camelCase for identifier names (variables and functions).
-* All names start with a letter.
-
-For example:
-
-`firstName = "John";`
-
-`lastName = "Doe";`
-
-`price = 19.90;`
-
-`tax = 0.20;`
-
-`fullPrice = price + (price * tax);`
-
-**Spaces Around Operators:**
-
-Always put spaces around operators ( = + - * / ), and after commas. For Example:
-
-`var x = y + z;`
-
-`var values = ["Volvo", "Saab", "Fiat"];`
-
-**Code Indentation:**
-
-Always use 4 spaces for indentation of code blocks. 
-
-**Statement Rules:**
-
-Always end a simple statement with a semicolon. For example:
-
-`var values = ["Volvo", "Saab", "Fiat"];`
-
-**General rules for complex (compound) statements:**
-
-* Put the opening bracket at the end of the first line.
-* Use one space before the opening bracket.
-* Put the closing bracket on a new line, without leading spaces.
-* Do not end a complex statement with a semicolon.
-
-**Line Length < 80**
-
-For readability, avoid lines longer than 80 characters.
-
-
-If a JavaScript statement does not fit on one line, the best place to break it, is after an operator or a comma.
+## Programming languages specific conventions
+* [Java](../java-conventions)
+* [JavaScript](../javascript-conventions)
 
 ## Documenting forks
 
