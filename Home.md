@@ -10,7 +10,7 @@ Welcome to the geosmartcity wiki!
 
 ## Organization info
 * [List of tasks and responsible partners](../wiki/List-of-tasks-and-responsible-partner)
-* [WP4 tatus](../wiki/wp4-status)
+* [WP4 status](../wiki/wp4-status)
 
 ## GeoSmartCity web url
 http://hub.geosmartcity.eu/
