@@ -40,4 +40,4 @@
 * 3.2.8 Tracing of sewage network. **On research**
   * Current vision: WPS using GraphT on the backend to perform network traversing.
 * 3.2.9 Use of GIS and SCADA information for water networks planning. **On development. Beta version**
-* 3.2.10 Use of GIS and SCADA information for water networks planning. **On development. Beta version**
+* 3.2.10 GIS access to Sensor data streaming services. **On development. Beta version**
