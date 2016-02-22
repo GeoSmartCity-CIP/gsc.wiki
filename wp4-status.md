@@ -31,7 +31,7 @@
 ## Underground
 
 * 3.2.3 [Geo crowd-sensing platform](https://github.com/GeoSmartCity-CIP/crowd-sourcing). **On development. Beta version**
-* 3.2.4 Field work verification and correction of [underground database information](https://github.com/GeoSmartCity-CIP/wiki/underground-database-information). **Not started**
+* 3.2.4 Field work verification and correction of [underground database information](https://github.com/GeoSmartCity-CIP/gsc/wiki/underground-database-information). **Not started**
 * 3.2.5 Creation and sharing of personalized maps by adding layers from different sources. **Dismissed**
 * 3.2.6 Field work orientation through [augmented-reality](https://github.com/GeoSmartCity-CIP/gsc-ar) and POIs. **On research**
 * 3.2.7 Analysis of interaction between environmental hazards and underground networks. **Dismissed**
