@@ -1,5 +1,8 @@
 This is hosted in the repository of the [52°North Sensor Observation Service (SOS)][1].
 
+See:
+https://github.com/52North/SOS/pull/399
+
 This 52°North SOS extension integrates [SCADA - (Supervisory Control and Data Acquisition)][6] models 
 of [Wonderware platforms][7] in the 52°North Sensor Observation Service (SOS) adding their entities 
 as "virtual" SOS objects (Offerings, Procedures, FOIs, Observations and so on). 
