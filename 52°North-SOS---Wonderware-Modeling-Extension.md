@@ -1,6 +1,3 @@
-# 52°North SOS - Wonderware Modeling Extension
-README file of the Wonderware Modeling Extension for the 52°North Sensor Observation Service (SOS)
-
 This is hosted in the repository of the [52°North Sensor Observation Service (SOS)][1].
 
 This 52°North SOS extension integrates [SCADA - (Supervisory Control and Data Acquisition)][6] models 
