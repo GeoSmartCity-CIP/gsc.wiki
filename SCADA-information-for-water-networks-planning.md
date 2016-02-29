@@ -4,54 +4,63 @@ A new 52°North SOS extension is developed to achieve this capability.
 
 # Work done
 
-Development of the **52°North SOS Hydrology Modeling Extension**
+Development of the **52°North SOS SCADA Modeling Extension**
 
 This is hosted in the repository of the [52°North Sensor Observation Service (SOS)][1].
 
 See:
 https://github.com/52North/SOS/pull/399
 
-This 52°North SOS extension integrates Hydrologic models in the 52°North Sensor Observation Service (SOS)
-adding their entities as "virtual" SOS objects (Offerings, Procedures, FOIs, Observations and so on). 
-Now, only [EPANET network models][6] are supported but other types can be added (e.g. [SWMM][8], [HEC-RAS][9]).
+This 52°North SOS extension integrates [SCADA - (Supervisory Control and Data Acquisition)][6] models 
+of [Wonderware platforms][7] in the 52°North Sensor Observation Service (SOS) adding their entities 
+as "virtual" SOS objects (Offerings, Procedures, FOIs, Observations and so on). 
 
-The plugin solves the models on-the-fly and gets their simulation results to inject them to output WEB responses.
-The hydraulical results are dynamically inserted using a mechanism of virtual injection of data in order to 
-avoid to save them in the main database managed by the 52°North SOS service.
+The plugin queries the data registered in the SCADA database to inject them to output WEB responses. 
+The data (Sensors, and historic-live records) are dynamically inserted using a mechanism of virtual 
+injection of data in order to avoid to save them in the main database managed by 
+the 52°North SOS service.
 
-All entities registered in each hydraulical model, and their respective simulation results, will create on-the-fly
+All SCADA entities configured, with their respective historic-live records, will create on-the-fly
 a set of available -Offering/Procedure/FeatureOfInterest/Observation/Timeseries- objects.
 
 The plugin is configured using a settings file hosted in `WEB-INF\dynamic-models` folder. 
-Each entry in this file defines the properties of a specific model (mainly the location of the network file).
+Each entry in this file defines the properties of a sensor type (with its database connection and its related geographical store).
 
-We can define an entry for an [EPANET network model][6] similar to:
+We can define an entry for an SCADA/Wonderware object type similar to:
 
-    <model class="org.n52.sos.extensions.hydrology.epanet.EpanetModel">
-      <name>Net1</name>
-      <description>EPANET Example Network 1 - inptools. A simple example.</description>
-      <objectFilter>*:*.*</objectFilter>
-      <relatedFeatureExpression></relatedFeatureExpression>
-      <fileName>hydrology/Net1.inp</fileName>
-      <srid>4326</srid>
-      <networkSolver class="org.n52.sos.extensions.hydrology.epanet.BaseformEpanetSolver" />
+    <model class="org.n52.sos.extensions.wonderware.SimpleFeatureModel">
+      <name>SCADA_flowmeters</name>
+      <description>My flowmeters.</description>
+      <databaseDriverClass>com.microsoft.sqlserver.jdbc.SQLServerDriver</databaseDriverClass>
+      <databaseConnectionUrl>jdbc:sqlserver://xxx.xxx.xxx.xxx:1433;DatabaseName=MyDatabase;user=myuser;Password=mypwd
+      </databaseConnectionUrl>
+      <featureStoreUrl>wonderware/Caudalimetros_SCADA.shp</featureStoreUrl>
+      <featureKey>SCADA</featureKey>
+      <attributes>
+        <attribute>
+          <attributeName>flow</attributeName>
+          <fieldId>SCADA</fieldId>
+          <dateFrom>2011-06-01 00:00:00</dateFrom>
+          <dateTo>now</dateTo>
+          <stepTime>300000</stepTime>
+          <RetrievalMode>Cyclic</RetrievalMode>
+          <RetrievalAlignment>StartDateAligned</RetrievalAlignment>
+        </attribute>
+      </attributes>      
     </model>
 
   Where:
 
-    * class: Java class used to manage a model.
-    * name: Name of the model (Unique).
-    * description: Label or description of the model.
-    * objectFilter: Optional filter to hide network objects in the "GetCapabilites" response to avoid huge responses.
-      We can define filters with this pattern: 
-      epanet_object_type[;epanet_object_type]:object_id[;object_id].property_mame[;property_mame].
-    * fileName: Path of the INP file.
-    * srid: ReferenceSystem ID of the coordinates of the objects managed.
-    * relatedFeatureExpression: text or url to insert in definition of the "virtual" offering to create (Optional).
-    * networkSolver: Java class used to solve the hydraulical network.
+    * class: Java class used to manage a specific SCADA/Wonderware object.
+    * name: Name of the object type (Unique).
+    * description: Label or description.
+    * databaseDriverClass: JDBC driver class to access to the database.
+    * databaseConnectionUrl: Connection string to the database.
+    * featureStoreUrl: Connection string to the GIS Feature Store. This store contains the related geometries of objects managed.
+    * featureKey: Fieldname key of the features.
+    * attributes: Settings set to configure the specific SCADA data retrieval mode.
 
-  As previously it said, only [EPANET network models][6] are supported. Now, the plugin provides a solver for EPANET models 
-  using the [Baseform-Epanet-Java-Library][7].
+  Now, only shapefiles are supported as feature sources.
 
 
 ## Branches
@@ -79,9 +88,8 @@ The latest release of 52°North SOS can be downloaded from this website:
     http://52north.org/downloads/sensor-web/sos
 
 ### Contents
-  * `/src` :                      The source files of this 52°North SOS extension
-  * `README` :                    This file
-  * `..\hydrology-core-library` : Core library to manage Hydraulic models
+  * `/src` :   The source files of this 52°North SOS extension
+  * `README` : This file
 
 ### Installation
 
@@ -102,8 +110,7 @@ A link to the contributors license agreement and further explanations are availa
 
 # Work remaining
 
-  * Other hydraulic model types can be added (e.g. [SWMM][8] or [HEC-RAS][9] models), new java classes are needed to manage them.
-  * Simulation of models with on-the-fly modifications would be possible implementing a mechanism (e.g. WPS requests) to notify the changes to the solver.
+  * It would be possible to implement the notification of alerts about values out of configured limits.
 
 # Current Issues
 
@@ -115,7 +122,5 @@ No issues found
 [3]: http://www.ogcnetwork.net/ows-9
 [4]: http://cite.opengeospatial.org/test_engine
 [5]: https://wiki.52north.org/bin/view/SensorWeb/SensorObservationServiceIVDocumentation
-[6]: http://www.epa.gov/water-research/epanet
-[7]: https://github.com/Baseform/Baseform-Epanet-Java-Library
-[8]: http://www.epa.gov/water-research/storm-water-management-model-swmm
-[9]: http://www.hec.usace.army.mil/software/hec-ras
+[6]: https://en.wikipedia.org/wiki/SCADA
+[7]: http://software.schneider-electric.com/wonderware
