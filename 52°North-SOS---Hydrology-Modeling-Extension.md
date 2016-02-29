@@ -100,11 +100,14 @@ A link to the contributors license agreement and further explanations are availa
     http://52north.org/about/licensing/cla-guidelines
 
 
-## Work remaining
+# Work remaining
 
   * Other hydraulic model types can be added (e.g. [SWMM][8] or [HEC-RAS][9] models), new java classes are needed to manage them.
   * Simulation of models with on-the-fly modifications would be possible implementing a mechanism (e.g. WPS requests) to notify the changes to the solver.
 
+# Current Issues
+
+No issues found
 
 --
 [1]: http://52north.org/communities/sensorweb/sos/index.html
