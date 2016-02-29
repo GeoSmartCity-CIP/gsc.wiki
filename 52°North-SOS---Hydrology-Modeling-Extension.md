@@ -1,3 +1,11 @@
+This page describes the new software developed to allow water networks planning using the SCADA information as source of SOS sensors.
+
+A new 52°North SOS extension is developed to achieve this capability.
+
+# Work done
+
+Development of the **52°North SOS Hydrology Modeling Extension**
+
 This is hosted in the repository of the [52°North Sensor Observation Service (SOS)][1].
 
 See:
