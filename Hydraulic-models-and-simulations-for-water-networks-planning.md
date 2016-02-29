@@ -1,4 +1,4 @@
-This page describes the new software developed to allow water networks planning using Hydraulic networks as source of SOS sensors. This new feature integrates the information of Hydraulic models, and their related simulation results, as dynamic streams of SOS observation data.
+This page describes the new software developed to allow water networks planning using Hydraulic networks as source of SOS sensors. This new feature integrates the information of hydraulical networks, and their related simulation results, as dynamic streams of SOS observation data.
 
 A new 52°North SOS extension is developed to achieve this capability.
 
