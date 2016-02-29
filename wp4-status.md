@@ -38,4 +38,4 @@
 * 3.2.8 [Tracing of sewage network](https://github.com/GeoSmartCity-CIP/gsc/wiki/Tracing-of-sewage-network).**On research**
   * Current vision: WPS using GraphT on the backend to perform network traversing.
 * 3.2.9 Use of GIS and [SCADA information for water networks planning](https://github.com/GeoSmartCity-CIP/gsc/wiki/SCADA-information-for-water-networks-planning). **Beta version**
-* 3.2.10 Use of GIS and [Hydraulic models and simulations for water networks planning](https://github.com/GeoSmartCity-CIP/gsc/wiki/Hydraulic-models-and-simulations-for-water-networks-planning). **Beta version**
+* 3.2.10 Use of GIS, [Hydraulic models and simulations for water networks planning](https://github.com/GeoSmartCity-CIP/gsc/wiki/Hydraulic-models-and-simulations-for-water-networks-planning). **Beta version**
