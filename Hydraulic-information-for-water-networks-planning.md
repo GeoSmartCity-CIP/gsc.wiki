@@ -1,4 +1,4 @@
-This page describes the new software developed to allow water networks planning using the SCADA information as source of SOS sensors.
+This page describes the new software developed to allow water networks planning using Hydraulic networks as source of SOS sensors.
 
 A new 52°North SOS extension is developed to achieve this capability.
 
