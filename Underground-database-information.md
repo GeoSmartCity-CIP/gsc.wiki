@@ -7,13 +7,16 @@
 github documentation url if available` |
 # Url-deploy
 url where can be tested
+
 #Status
 on development, on research, releasing, done
-# Version| `version tag`|
+
+# Version
+version tag`
  
 ### Work done
  
-||
+
 |-|
 |Service can do this|
 |Library can do that|
@@ -25,7 +28,4 @@ on development, on research, releasing, done
 |Testing, developing, deploying, features, reasearch, etc.|
  
 ### Current Issues
- 
-||
-|-|
-|Lot of work, low salary, etc.|
+...
