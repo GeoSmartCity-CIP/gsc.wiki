@@ -2,12 +2,14 @@
  
 > Description: `blah blah service implemented from scratch or plugin on X product or blah blah`
  
-|||
-|-|-|
-| Url-dev | `github documentation url if available` |
-| Url-deploy| `url where can be tested`|
-| Status| `on development, on research, releasing, done`|
-| Version| `version tag`|
+
+#Url-dev 
+github documentation url if available` |
+# Url-deploy
+url where can be tested
+#Status
+on development, on research, releasing, done
+# Version| `version tag`|
  
 ### Work done
  
