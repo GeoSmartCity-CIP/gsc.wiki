@@ -4,7 +4,7 @@ A new 52°North SOS extension is developed to achieve this capability.
 
 # Work done
 
-Development of the **52°North SOS SCADA/Wonderware Modeling Extension**
+Development of the **52°North SOS Wonderware Modeling Extension**
 
 This is hosted in the repository of the [52°North Sensor Observation Service (SOS)][1].
 
