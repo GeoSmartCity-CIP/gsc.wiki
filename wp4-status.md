@@ -6,24 +6,28 @@
 
 ## Green energy
 * 3.1.1 Building "on-site" data quality check. **On development. Beta version**
- * WFS-T configured
+ * [wiki](https://github.com/GeoSmartCity-CIP/gsc/wiki/GSC-Building-on-site-check)
 * 3.1.2 Estimation of energy performance of buildings. **On development. Alpha version**
+ * [wiki](https://github.com/GeoSmartCity-CIP/gsc/wiki/GSC-Estimation-of-EP)
 * 3.1.3 Buildings CO2 emissions estimation. **On research**
+ * [wiki](https://github.com/GeoSmartCity-CIP/gsc/wiki/GSC-Estimation-of-CO2)
 * 3.1.4 Heat consumption dashboard. **On research**
 * 3.1.5 Green energy report. **On research**
-* 3.1.6 Upload of future buildings dataset. **On research**
-* 3.1.8 Solar potential calculation. **On research**
- * development starting on Feb 4th (SGIS)
-* 3.1.9 Zero-balance layer. **On research**
- * development starting on Feb 8th (SGIS)
+* 3.1.6 Upload of future buildings dataset. **On development. Alpha version**
+ * [wiki](https://github.com/GeoSmartCity-CIP/gsc/wiki/GSC-Upload-of-future-buildings-dataset)
+* 3.1.8 Solar potential calculation. **On development. Alpha version**
+ * [wiki](https://github.com/GeoSmartCity-CIP/gsc/wiki/GSC-solar-potential-calculation)
+* 3.1.9 Zero-balance layer. **On development. Alpha version**
 * 3.1.10 Multilingual Address Geocoding. **Releasing. RC version**
  * development completed (EPSGR), service to be deployed on hub.geosmartcity (EPSGR with SGIS support)
 * 3.1.11 Green preferences and routing. **Releasing. RC version** 
- * realeased [testPage](http://hub.geosmartcity.eu/routing-preferences/testService.jsp) and [wiki](https://github.com/GeoSmartCity-CIP/gsc/wiki/Routing-Preferences)
+ * [test](http://hub.geosmartcity.eu/routing-preferences/testService.jsp) 
+ * [wiki](https://github.com/GeoSmartCity-CIP/gsc/wiki/Routing-Preferences)
 * 3.1.12 Next departure time. **Releasing. RC version** 
- * see [wiki](https://github.com/GeoSmartCity-CIP/gsc-opentripplanner/wiki/GSC---Next-departure-time)
+ * [wiki](https://github.com/GeoSmartCity-CIP/gsc-opentripplanner/wiki/GSC---Next-departure-time)
 * 3.1.13 Drive to park. **Releasing. RC version** 
- * see [testPage](http://hub.geosmartcity.eu/opentripplanner/) and [wiki](https://github.com/GeoSmartCity-CIP/gsc-opentripplanner/wiki/GSC-Drive-to-park)
+ * [test](http://hub.geosmartcity.eu/opentripplanner/) 
+ * [wiki](https://github.com/GeoSmartCity-CIP/gsc-opentripplanner/wiki/GSC-Drive-to-park)
 * 3.1.14 OpenStreetMap editing. **On research**
  * export to .OSM format (service to be started in March)
 
