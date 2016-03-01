@@ -1,5 +1,27 @@
 # Routing Preferences Services
 
+**Description**
+
+Routing calculation based on green preferences (avoid most crowded routes, use public transportation, minimize fuel consumption).
+This service provides routes calculated for different types of vehicles (depending on user preference for maximum distances) so to let users to select “zero emission” instead of bus or private car.
+CO2 equivalent emissions will be based on available data and statistics provided by the European Environmental Agency (EEA, 2015).
+
+
+**Work done**
+
+…
+
+**Work remaining**
+
+…
+
+**Current issues**
+
+…
+
+
+## Details
+
 The list of avaliable services include:
 
 1. Save itinerary
