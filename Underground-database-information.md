@@ -1,31 +1,27 @@
-## Scenario: `write title`
+## Scenario: Field work verification and correction of underground database information
  
-> Description: `blah blah service implemented from scratch or plugin on X product or blah blah`
+Service for Field work verification and correction of both graphics and information about objects, developed from scratch
  
 
-#Url-dev 
-github documentation url if available` |
-# Url-deploy
-url where can be tested
-
-#Status
-on development, on research, releasing, done
+# Status
+On development
 
 # Version
-version tag`
- 
-### Work done
- 
+On development
 
-|-|
-|Service can do this|
-|Library can do that|
  
-### Work remaining
+## Work done
  
-||
-|-|
-|Testing, developing, deploying, features, reasearch, etc.|
+Solution has been choosen - dedicated table on PostGIS to be used for saving/updating edits via WFS-T.
  
-### Current Issues
-...
+## Work remaining
+ 
+Developing interface which will connect database with gsc.js library.
+ 
+## Current Issues
+
+PostGIS configuration
+
+## Url-dev 
+
+## Url-deploy
