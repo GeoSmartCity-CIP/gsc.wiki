@@ -1,29 +1,25 @@
-## Scenario: `write title`
+## Scenario: Upstream and downstream tracing from a single node in the sewage network
  
-> Description: `blah blah service implemented from scratch or plugin on X product or blah blah`
- 
-|||
-|-|-|
-| Url-dev | `github documentation url if available` |
-| Url-deploy| `url where can be tested`|
-| Status| `on development, on research, releasing, done`|
-| Version| `version tag`|
+> Description: Select a single node as the starting point for upstream and/or downstream tracing along the connected sewage network. Return a list sewage pipes traversed during the trace; in no particular order.
+
+Source repository: [https://github.com/GeoSmartCity-CIP/vmm-gsc-tracing](https://github.com/GeoSmartCity-CIP/vmm-gsc-tracing)
+Status: Preliminary development test
  
 ### Work done
- 
-||
-|-|
-|Service can do this|
-|Library can do that|
+
+Sample Java source code and tests with sample networks, including double path, parallel path and loops to verify the functionality of the JGraphT library.
+JPA mapping to a realistic network stored in PostGIS database, tracing test with this database.
+Short report on single run performance.
+Output available for visualisation in QGIS.
+
  
 ### Work remaining
- 
-||
-|-|
-|Testing, developing, deploying, features, reasearch, etc.|
+
+Service API: WPS or REST
+Conditional traversal (parameter input)
+GML or GeoJSON output
  
 ### Current Issues
- 
-||
-|-|
-|Lot of work, low salary, etc.|
+
+Synchronisation with other project planning. Further development of tracing wil continue in April 2016.
+
