@@ -20,6 +20,7 @@
 * 3.1.9 Zero-balance layer. **On development. Alpha version**
 * 3.1.10 Multilingual Address Geocoding. **Releasing. RC version**
  * development completed (EPSGR), service to be deployed on hub.geosmartcity (EPSGR with SGIS support)
+ * [wiki]
 * 3.1.11 Green preferences and routing. **Releasing. RC version** 
  * [test](http://hub.geosmartcity.eu/routing-preferences/testService.jsp) 
  * [wiki](https://github.com/GeoSmartCity-CIP/gsc/wiki/Routing-Preferences)
