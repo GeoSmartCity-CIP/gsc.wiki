@@ -9,15 +9,15 @@ CO2 equivalent emissions will be based on available data and statistics provided
 
 **Work done**
 
-…
+All done
 
 **Work remaining**
 
-…
+None
 
 **Current issues**
 
-…
+None
 
 
 ## Details
