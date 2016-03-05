@@ -9,11 +9,11 @@ CO2 equivalent emissions will be based on available data and statistics provided
 
 **Work done**
 
-All done
+Development completed and service deployed
 
 **Work remaining**
 
-None
+Integrated test
 
 **Current issues**
 
