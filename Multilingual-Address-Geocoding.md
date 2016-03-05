@@ -2,7 +2,8 @@
 
 **Description**
 
-Multilingual Address Geocoding will be used to retrieve the location of one or more given addresses. The service will be used as input in the routing service between two addresses. 
+Multilingual Address Geocoding will be used to retrieve the location of one or more given addresses. The service will be used as input in the routing service between two addresses: given one or more addresses this service retrieves their location. 
+
 
 **Work done**
 
@@ -10,7 +11,7 @@ The development of the service has been completed.
 
 **Work remaining**
 
-The service will be deployed on hub.geosmartcity. 
+Deployment on hub.geosmartcity and integrated test.
 
 **Current issues**
 
