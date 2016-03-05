@@ -12,7 +12,9 @@
 * 3.1.3 Buildings CO2 emissions estimation. **On research**
  * [wiki](https://github.com/GeoSmartCity-CIP/gsc/wiki/GSC-Estimation-of-CO2)
 * 3.1.4 Heat consumption dashboard. **On research**
+ * [wiki](https://github.com/GeoSmartCity-CIP/gsc/wiki/GSC-Heat-consumption-dashboard)
 * 3.1.5 Green energy report. **On research**
+ * [wiki](https://github.com/GeoSmartCity-CIP/gsc/wiki/GSC-GE-Report)
 * 3.1.6 Upload of future buildings dataset. **On development. Alpha version**
  * [wiki](https://github.com/GeoSmartCity-CIP/gsc/wiki/GSC-Upload-of-future-buildings-dataset)
 * 3.1.8 Solar potential calculation. **On development. Alpha version**
