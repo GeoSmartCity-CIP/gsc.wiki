@@ -17,15 +17,17 @@
  * [wiki](https://github.com/GeoSmartCity-CIP/gsc/wiki/GSC-GE-Report)
 * 3.1.6 Upload of future buildings dataset. **On development. Alpha version**
  * [wiki](https://github.com/GeoSmartCity-CIP/gsc/wiki/GSC-Upload-of-future-buildings-dataset)
-* 3.1.8 Solar potential calculation. **On development. Alpha version**
+* 3.1.7 Solar potential calculation. **On development. Alpha version**
  * [wiki](https://github.com/GeoSmartCity-CIP/gsc/wiki/GSC-solar-potential-calculation)
-* 3.1.9 Zero-balance layer. **On development. Alpha version**
+* 3.1.8 Zero-balance layer. **On development. Alpha version**
  * [wiki](https://github.com/GeoSmartCity-CIP/gsc/wiki/GSC-Zero-balance-layer)
-* 3.1.10 Multilingual Address Geocoding. **Releasing. RC version**
+* 3.1.9 Multilingual Address Geocoding. **Releasing. RC version**
  * [wiki](https://github.com/GeoSmartCity-CIP/gsc/wiki/Multilingual-Address-Geocoding)
-* 3.1.11 Green preferences and routing. **Releasing. RC version** 
+* 3.1.10 Green preferences and routing. **Releasing. RC version** 
  * [test](http://hub.geosmartcity.eu/routing-preferences/testService.jsp) 
  * [wiki](https://github.com/GeoSmartCity-CIP/gsc/wiki/Routing-Preferences)
+* 3.1.11 Comment and save green rout. **On development** 
+ * [wiki](https://github.com/GeoSmartCity-CIP/gsc/wiki/GSC-Comment-save-green-route)
 * 3.1.12 Next departure time. **Releasing. RC version** 
  * [wiki](https://github.com/GeoSmartCity-CIP/gsc-opentripplanner/wiki/GSC---Next-departure-time)
 * 3.1.13 Drive to park. **Releasing. RC version** 
