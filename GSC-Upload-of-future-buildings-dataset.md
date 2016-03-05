@@ -1,4 +1,4 @@
-# GSC Upload of future buildings dataset
+# Upload of future buildings dataset
 
 **Description**
 Ingestion of small datasets representing spatial features of new/designed future buildings where to perform solar potential analysis.
