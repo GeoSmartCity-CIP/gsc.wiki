@@ -31,8 +31,9 @@
 * 3.1.13 Drive to park. **Releasing. RC version** 
  * [test](http://hub.geosmartcity.eu/opentripplanner/) 
  * [wiki](https://github.com/GeoSmartCity-CIP/gsc-opentripplanner/wiki/GSC-Drive-to-park)
-* 3.1.14 OpenStreetMap editing. **On research**
+* 3.1.14 OpenStreetMap export. **On research**
  * export to .OSM format (service to be started in March)
+ * [wiki](https://github.com/GeoSmartCity-CIP/gsc-opentripplanner/wiki/GSC-OSM-export)
 
 
 ## Underground
