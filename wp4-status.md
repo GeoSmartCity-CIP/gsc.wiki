@@ -16,7 +16,7 @@
 * 3.1.5 Green energy report. **On research**
  * [wiki](https://github.com/GeoSmartCity-CIP/gsc/wiki/GSC-GE-Report)
 * 3.1.6 Upload of future buildings dataset. **On development. Alpha version**
- * [wiki](https://github.com/GeoSmartCity-CIP/gsc/wiki/GSC-Upload-of-future-buildings-dataset)
+ * [wiki](https://github.com/GeoSmartCity-CIP/gsc/wiki/Upload-of-future-buildings-dataset)
 * 3.1.8 Solar potential calculation. **On development. Alpha version**
  * [wiki](https://github.com/GeoSmartCity-CIP/gsc/wiki/GSC-solar-potential-calculation)
 * 3.1.9 Zero-balance layer. **On development. Alpha version**
