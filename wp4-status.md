@@ -20,6 +20,7 @@
 * 3.1.8 Solar potential calculation. **On development. Alpha version**
  * [wiki](https://github.com/GeoSmartCity-CIP/gsc/wiki/GSC-solar-potential-calculation)
 * 3.1.9 Zero-balance layer. **On development. Alpha version**
+ * [wiki](https://github.com/GeoSmartCity-CIP/gsc/wiki/GSC-Zero-balance-layer)
 * 3.1.10 Multilingual Address Geocoding. **Releasing. RC version**
  * [wiki](https://github.com/GeoSmartCity-CIP/gsc/wiki/Multilingual-Address-Geocoding)
 * 3.1.11 Green preferences and routing. **Releasing. RC version** 
