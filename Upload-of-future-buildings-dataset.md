@@ -7,6 +7,7 @@ The ingestion is a simple on-the-fly upload of small-sized files in the followin
 * GML (optionally, with Z dimension)
 * KML
 * CityGML
+
 Data are automatically ingested into a spatial database (PostGIS) and temporarily appended to existing tables already containing spatial features of existing buildings.
 
 
