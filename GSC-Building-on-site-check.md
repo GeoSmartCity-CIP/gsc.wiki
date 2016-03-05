@@ -9,11 +9,11 @@ On-site data quality check are performed using WFS-T services, on top of GeoSmar
 
 **Work done**
 
-All done
+Completed
 
 **Work remaining**
 
-None
+Integrated test with client (Map4data app)
 
 **Current issues**
 
@@ -21,3 +21,5 @@ None
 
 
 ## Details
+
+...
