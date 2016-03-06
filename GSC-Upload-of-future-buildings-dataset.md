@@ -31,4 +31,4 @@ Finalization of the writing of kml geometry in db
 
 ## Details
 
-To define supported versions
+To define supported versions of the input file
