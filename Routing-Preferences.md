@@ -84,7 +84,7 @@ For example we could search for all the itineraries belonging to a specific user
 
 	'userId' = '1'
 
-As mentioned in the previous paragraph the userId parameter is saved in the firs json level, so the query is quite simple.
+As mentioned in the previous paragraph the userId parameter is saved in the first json level, so the query is quite simple.
 
 Another example could be retrieving all the itineraries that have a specific request parameter. Those parameters are inside the requestParameters element. Therefore an example to do that is:
 	
