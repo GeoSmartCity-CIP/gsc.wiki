@@ -102,6 +102,7 @@ We could also use brackets to order the clauses:
 
 		
 This image shows how the test service page looks as we select the get itinerary service. 
+
 1.	In the Text field the user has to insert a query following the aforementioned syntax.
 
 ![](https://github.com/GeoSmartCity-CIP/gsc/blob/develop/docs/rpimg5.png)
