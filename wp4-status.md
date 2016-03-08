@@ -49,7 +49,6 @@
  * [wiki](https://github.com/GeoSmartCity-CIP/gsc-ar)
 * 3.2.7 Analysis of interaction between environmental hazards and underground networks. **Dismissed**
 * 3.2.8 Tracing of sewage network **Proof of concept; Development on hold**
-  * Current vision: WPS using GraphT on the backend to perform network traversing.
  * [wiki](https://github.com/GeoSmartCity-CIP/gsc/wiki/Tracing-of-sewage-network)
 * 3.2.9 Use of GIS and SCADA information for water networks planning. **Beta version**
  * [wiki](https://github.com/GeoSmartCity-CIP/gsc/wiki/SCADA-information-for-water-networks-planning)
