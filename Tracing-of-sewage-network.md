@@ -23,3 +23,6 @@ GML or GeoJSON output
 
 Synchronisation with other project planning. Further development of tracing wil continue in April 2016.
 
+##Details
+ [Tracing of sewage network]  Proof of concept; Development on hold
+Current vision: WPS using GraphT on the backend to perform network traversing.
