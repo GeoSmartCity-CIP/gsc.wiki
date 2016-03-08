@@ -8,20 +8,18 @@ On development
 
 # Version
 On development
-
  
 ## Work done
- 
 Solution has been choosen - dedicated table on PostGIS to be used for saving/updating edits via WFS-T.
  
 ## Work remaining
- 
 Developing interface which will connect database with gsc.js library.
  
 ## Current Issues
-
 PostGIS configuration
 
-## Url-dev 
+## Details
 
-## Url-deploy
+### Url-dev 
+
+### Url-deploy
