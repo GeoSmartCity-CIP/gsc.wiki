@@ -41,7 +41,7 @@
 ## Underground
 
 * 3.2.3 Geo crowd-sensing platform. **On development. Beta version**
- * [wiki](https://github.com/GeoSmartCity-CIP/crowd-sourcing)
+ * [wiki](https://github.com/GeoSmartCity-CIP/crowd-sourcing/wiki)
 * 3.2.4 Field work verification and correction of underground database information. **Not started**
  * [wiki](https://github.com/GeoSmartCity-CIP/gsc/wiki/underground-database-information)
 * 3.2.5 Creation and sharing of personalized maps by adding layers from different sources. **Dismissed**
