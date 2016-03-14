@@ -40,8 +40,7 @@
         <tr>
             <td><a href="task-install-basic-apps">Install basic applications</a></td>
             <td>
-                <p>SINERGIS to install and configure</p>
-                <p>TRACASA, to support other technical partners on Docker or other</p>
+                <p>SINERGIS to install and configure</p>              
             </td>
             <td>In progress</td>
         </tr>
