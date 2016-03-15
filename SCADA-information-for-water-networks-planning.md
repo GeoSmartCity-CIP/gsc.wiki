@@ -5,11 +5,8 @@ A new 52°North SOS extension is developed to achieve this capability.
 # Work done
 
 Development of the **52°North SOS Wonderware Modeling Extension**
-
 This is hosted in the repository of the [52°North Sensor Observation Service (SOS)][1].
-
-See:
-https://github.com/52North/SOS/pull/399
+See: https://github.com/52North/SOS/pull/399
 
 This 52°North SOS extension integrates [SCADA - (Supervisory Control and Data Acquisition)][6] models 
 of [Wonderware platforms][7] in the 52°North Sensor Observation Service (SOS) adding their entities 
@@ -72,6 +69,25 @@ specification within the [OGC CITE testing][4] in December of 2012.
 This project follows the [Gitflow branching model](http://nvie.com/posts/a-successful-git-branching-model/). "master" reflects the latest stable release.
 Ongoing development is done in branch [develop](../../tree/develop) and dedicated feature branches (feature-*).
 
+# Work remaining
+
+  * It would be possible to implement the notification of alerts about values out of configured limits.
+
+# Current Issues
+
+No issues found
+
+--
+[1]: http://52north.org/communities/sensorweb/sos/index.html
+[2]: https://portal.opengeospatial.org/files/?artifact_id=47599
+[3]: http://www.ogcnetwork.net/ows-9
+[4]: http://cite.opengeospatial.org/test_engine
+[5]: https://wiki.52north.org/bin/view/SensorWeb/SensorObservationServiceIVDocumentation
+[6]: https://en.wikipedia.org/wiki/SCADA
+[7]: http://software.schneider-electric.com/wonderware
+
+## Details
+
 ## Code Compilation
 
 This project is managed with Maven. Simply run `mvn clean install` to create a deployable .JAR file.
@@ -107,20 +123,3 @@ A link to the contributors license agreement and further explanations are availa
 
     http://52north.org/about/licensing/cla-guidelines
 
-
-# Work remaining
-
-  * It would be possible to implement the notification of alerts about values out of configured limits.
-
-# Current Issues
-
-No issues found
-
---
-[1]: http://52north.org/communities/sensorweb/sos/index.html
-[2]: https://portal.opengeospatial.org/files/?artifact_id=47599
-[3]: http://www.ogcnetwork.net/ows-9
-[4]: http://cite.opengeospatial.org/test_engine
-[5]: https://wiki.52north.org/bin/view/SensorWeb/SensorObservationServiceIVDocumentation
-[6]: https://en.wikipedia.org/wiki/SCADA
-[7]: http://software.schneider-electric.com/wonderware
