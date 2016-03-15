@@ -59,16 +59,6 @@ We can define an entry for an SCADA/Wonderware object type similar to:
 
   Now, only shapefiles are supported as feature sources.
 
-
-## Branches
-
-The 52°North SOS is a reference implementation of the [OGC Sensor Observation Service specification (version 2.0)][2]. 
-It was implemented during the [OGC Web Services Testbed, Phase 9 (OWS-9)][3] and tested to be compliant to this 
-specification within the [OGC CITE testing][4] in December of 2012.
-
-This project follows the [Gitflow branching model](http://nvie.com/posts/a-successful-git-branching-model/). "master" reflects the latest stable release.
-Ongoing development is done in branch [develop](../../tree/develop) and dedicated feature branches (feature-*).
-
 # Work remaining
 
   * It would be possible to implement the notification of alerts about values out of configured limits.
@@ -86,40 +76,34 @@ No issues found
 [6]: https://en.wikipedia.org/wiki/SCADA
 [7]: http://software.schneider-electric.com/wonderware
 
-## Details
+# Details
+## Branches
+The 52°North SOS is a reference implementation of the [OGC Sensor Observation Service specification (version 2.0)][2]. 
+It was implemented during the [OGC Web Services Testbed, Phase 9 (OWS-9)][3] and tested to be compliant to this 
+specification within the [OGC CITE testing][4] in December of 2012.
+
+This project follows the [Gitflow branching model](http://nvie.com/posts/a-successful-git-branching-model/). "master" reflects the latest stable release.
+Ongoing development is done in branch [develop](../../tree/develop) and dedicated feature branches (feature-*).
 
 ## Code Compilation
-
 This project is managed with Maven. Simply run `mvn clean install` to create a deployable .JAR file.
 
-
-## Distributions
-
+### Distributions
 Here you can find some information that relates to the distributions of the 52°North SOS.
 
 ### Download
-
-The latest release of 52°North SOS can be downloaded from this website:
-
-    http://52north.org/downloads/sensor-web/sos
+The latest release of 52°North SOS can be downloaded from this website: http://52north.org/downloads/sensor-web/sos
 
 ### Contents
   * `/src` :   The source files of this 52°North SOS extension
   * `README` : This file
 
 ### Installation
-
 No printer friendly installation guide exist for this release. Instead, refer to the [wiki documentation][5].
 
-
-## Contributing
-
+### Contributing
 You are interesting in contributing the 52°North SOS and you want to pull your changes to the 52N repository to make it available to all?
-
 In that case we need your official permission and for this purpose we have a so called contributors license agreement (CLA) in place. 
 With this agreement you grant us the rights to use and publish your code under an open source license.
-
-A link to the contributors license agreement and further explanations are available here: 
-
-    http://52north.org/about/licensing/cla-guidelines
+A link to the contributors license agreement and further explanations are available here:    http://52north.org/about/licensing/cla-guidelines
 
