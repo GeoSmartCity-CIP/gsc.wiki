@@ -2,13 +2,6 @@
  
 Service for Field work verification and correction of both graphics and information about objects, developed from scratch
  
-
-# Status
-On development
-
-# Version
-On development
- 
 ## Work done
 Solution has been choosen - dedicated table on PostGIS to be used for saving/updating edits via WFS-T.
  
@@ -20,6 +13,9 @@ PostGIS configuration
 
 ## Details
 
+### Status
+On development
+### Version
+On development
 ### Url-dev 
-
 ### Url-deploy
