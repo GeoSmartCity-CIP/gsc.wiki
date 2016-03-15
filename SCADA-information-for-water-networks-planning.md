@@ -1,5 +1,4 @@
 This page describes the new software developed to allow water networks planning using the SCADA information as source of SOS sensors.
-
 A new 52°North SOS extension is developed to achieve this capability.
 
 ## Work done
@@ -58,7 +57,7 @@ We can define an entry for an SCADA/Wonderware object type similar to:
   Now, only shapefiles are supported as feature sources.
 
 ## Work remaining
-  * It would be possible to implement the notification of alerts about values out of configured limits.
+It would be possible to implement the notification of alerts about values out of configured limits.
 
 ## Current Issues
 No issues found
