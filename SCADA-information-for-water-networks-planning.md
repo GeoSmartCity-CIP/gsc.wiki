@@ -93,7 +93,6 @@ In that case we need your official permission and for this purpose we have a so 
 With this agreement you grant us the rights to use and publish your code under an open source license.
 A link to the contributors license agreement and further explanations are available here:    http://52north.org/about/licensing/cla-guidelines
 
-#### Useful links
 [1]: http://52north.org/communities/sensorweb/sos/index.html
 [2]: https://portal.opengeospatial.org/files/?artifact_id=47599
 [3]: http://www.ogcnetwork.net/ows-9
