@@ -9,7 +9,7 @@ Development of the **52°North SOS Hydrology Modeling Extension**
 This is hosted in the repository of the [52°North Sensor Observation Service (SOS)][1].
 
 See:
-https://github.com/52North/SOS/pull/399
+https://github.com/52North/SOS/pull/404
 
 This 52°North SOS extension integrates Hydrologic models in the 52°North Sensor Observation Service (SOS)
 adding their entities as "virtual" SOS objects (Offerings, Procedures, FOIs, Observations and so on). 
