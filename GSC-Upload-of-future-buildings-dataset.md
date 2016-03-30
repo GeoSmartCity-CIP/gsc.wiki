@@ -15,18 +15,14 @@ Data are automatically ingested into a spatial database (PostGIS) and temporaril
 
 Definition of db structure to store data of files SHP, KML, GML and CityGML.
 
-Partially implemented processing and ingestion of files: shp, kml and gml. Every possibilities are already provided thru one single REST service. 
+Implemented processing and ingestion of files: shp, kml and gml. Every possibilities are already provided thru one single REST service.
+It was implemented automatic managing of dataset with different epsg. A new pilot can ulpload data in own reference system without any preconfiguration 
 
 **Work remaining**
 
-Processing and ingestion of CityGml files.
-
-Finalization of the writing of kml geometry in db
-
+Validation of input data
 
 **Current issues**
-
-3d geometry processing in shape format
 
 
 ## Details
