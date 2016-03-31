@@ -7,7 +7,7 @@ This is hosted in the repository of the [52°North Sensor Observation Service (S
 
 See: https://github.com/52North/SOS/pull/404
 
-Merged: https://github.com/52North/SOS/tree/feature/dynamic_observable_objects
+Branch merged: https://github.com/52North/SOS/tree/feature/dynamic_observable_objects
 
 This 52°North SOS extension integrates [SCADA - (Supervisory Control and Data Acquisition)][6] models 
 of [Wonderware platforms][7] in the 52°North Sensor Observation Service (SOS) adding their entities 
