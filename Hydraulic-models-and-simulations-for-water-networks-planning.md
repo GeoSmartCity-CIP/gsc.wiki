@@ -11,6 +11,9 @@ This is hosted in the repository of the [52°North Sensor Observation Service (S
 See:
 https://github.com/52North/SOS/pull/404
 
+Branch:
+https://github.com/52North/SOS/tree/feature/dynamic_observable_objects
+
 This 52°North SOS extension integrates Hydrologic models in the 52°North Sensor Observation Service (SOS)
 adding their entities as "virtual" SOS objects (Offerings, Procedures, FOIs, Observations and so on). 
 Now, only [EPANET network models][6] are supported but other types can be added (e.g. [SWMM][8], [HEC-RAS][9]).
