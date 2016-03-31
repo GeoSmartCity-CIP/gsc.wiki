@@ -5,9 +5,7 @@ A new 52°North SOS extension is developed to achieve this capability.
 Development of the **52°North SOS Wonderware Modeling Extension**
 This is hosted in the repository of the [52°North Sensor Observation Service (SOS)][1].
 
-See: https://github.com/52North/SOS/pull/404
-
-Merged: https://github.com/52North/SOS/tree/feature/dynamic_observable_objects
+See ([merged](https://github.com/52North/SOS/tree/feature/dynamic_observable_objects)): https://github.com/52North/SOS/pull/404
 
 This 52°North SOS extension integrates [SCADA - (Supervisory Control and Data Acquisition)][6] models 
 of [Wonderware platforms][7] in the 52°North Sensor Observation Service (SOS) adding their entities 
@@ -103,4 +101,3 @@ A link to the contributors license agreement and further explanations are availa
 [5]: https://wiki.52north.org/bin/view/SensorWeb/SensorObservationServiceIVDocumentation
 [6]: https://en.wikipedia.org/wiki/SCADA
 [7]: http://software.schneider-electric.com/wonderware
-
