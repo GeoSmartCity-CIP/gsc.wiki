@@ -28,9 +28,14 @@ The REST service is reachable at http://hub.geosmartcity.eu/building/
 
 For use the service the client must:     
     1.  [Required] Upload the file that contains the building for the new area
-    2.  [Required for 2d geometry ] Suggest the field that contains the height value 
+
+    2.  [Required for 2d geometry ] Suggest the field that contains the height value
+
     3.  [Required] Suggest the epsg for the reference system (for example: 3763 for Portugual) 
+
     4.  [Optional for gml Inspire] Suggest the field that contains the localId for Inspire (ex: localId)
+
     5.  [Optional for gml Inspire] Suggest the field that contains the namespace for Inspire (ex: namespace)
+
 
 For the api for this service look Swagger page http://hub.geosmartcity.eu/swagger/
