@@ -12,7 +12,7 @@ The result of this service will be a map to be made available as WMS layer, with
 The estimation oof the solar potential is performed using the standard wps request. The request take as input the following information:
 
 1. [Required] **dsm**: a Digital elevation model (for Portugal uses gsc:dsm_oeiras)
-2. [Required] **dtm **Digital terrain model (for Portugal uses gsc:dtm_oeiras)
+2. [Required] **dtm**: Digital terrain model (for Portugal uses gsc:dtm_oeiras)
 3. [Required] **lin**: A single value of the Linke atmospheric turbidity coefficient
 4. [Required] **alb**: A single value of the ground albedo coefficient
 5. [Required] **coefbh**: A single value of the real-sky beam radiation coefficient (thick cloud)
@@ -28,4 +28,4 @@ As result of the computation a getMap request is returned with the url for the r
 
 **Test case**
 
-The simplest way to test the service can be the wps demo service that is provided by geoserver, at the following addressed: http://hub.geosmartcity.eu/geoserver/web/?wicket:bookmarkablePage=:org.geoserver.wps.web.WPSRequestBuilder and choose **gsc:SolarPotentialCalculation**
+The simplest way to test the service can be the wps demo service that is provided by geoserver, at the following addressed: http://hub.geosmartcity.eu/geoserver/web/?wicket:bookmarkablePage=:org.geoserver.wps.web.WPSRequestBuilder and choose _**gsc:SolarPotentialCalculation**_
