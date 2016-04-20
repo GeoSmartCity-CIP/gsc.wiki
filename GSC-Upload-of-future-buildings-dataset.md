@@ -34,5 +34,15 @@ For use the service the client must:
     4.  [Optional for gml Inspire] Suggest the field that contains the localId for Inspire (ex: localId)
     5.  [Optional for gml Inspire] Suggest the field that contains the namespace for Inspire (ex: namespace)
 
-
 For the api for this service look Swagger page http://hub.geosmartcity.eu/swagger/
+
+**Work remaining**
+
+None
+
+**Current issues**
+
+None
+
+
+## Details
