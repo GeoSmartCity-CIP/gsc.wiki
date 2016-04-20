@@ -24,7 +24,7 @@ The estimation oof the solar potential is performed using the standard wps reque
 11. [Default 1] **bufferArea**: Meters for buffered area. Infact the “area of interest” where to perform the estimation: this will be automatically calculated using the bounding box of the features contained in the uploaded “future” buildings dataset; the bounding box will be buffered by XXX meters, and the buffer area will be taken to clip the original DSM
 12. [Optional/Required] **email**: email address for notifications when the service ends
 
-The buildings must be uploaded using [Upload of future buildings](https://github.com/GeoSmartCity-CIP/gsc/wiki/GSC-Upload-of-future-buildings-dataset) with the service described above and edited with the wfs-t: the user should decide if the new features will be confirmed or removed using the attribute lifespan_end.
+The buildings must be uploaded using [Upload of future buildings](https://github.com/GeoSmartCity-CIP/gsc/wiki/GSC-Upload-of-future-buildings-dataset) and edited with the wfs-t: the user should decide if the new features will be confirmed or removed using the attribute lifespan_end.
 Then it is necessary indicate in the wps request, for building, a CQL_FILTER with lifespan_end null and an optional lifespan_beginning (if you want filter for the upload date)
 
 Example for buildings
