@@ -9,11 +9,11 @@ Tables summarizing results (e.g. on annual basis) and maps at municipal or sub-m
 
 **Work done**
 
-Research
+Development drafted as RESTful service based on JSON document.
 
 **Work remaining**
 
-Development and deployment
+Deployment on hub.geosmartcity.eu as servlet on Tomcat.
 
 **Current issues**
 
@@ -22,4 +22,3 @@ None
 
 ## Details
 
-...
