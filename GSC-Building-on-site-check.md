@@ -9,11 +9,11 @@ On-site data quality check are performed using WFS-T services, on top of GeoSmar
 
 **Work done**
 
-Completed
+Development completed, with mobile client app available on https://play.google.com/store/apps/details?id=it.sinergis.geosmartcity.map4data
 
 **Work remaining**
 
-Integrated test with client (Map4data app)
+None
 
 **Current issues**
 
