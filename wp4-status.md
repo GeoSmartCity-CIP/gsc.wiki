@@ -5,35 +5,40 @@
 * [Repository conventions to be adopted](../wiki/gsc-repositories). Please read the previous link to understand how **alpha**. **beta** and **rc** is understood.
 
 ## Green energy
-* 3.1.1 Building "on-site" data quality check. **On development. Beta version**
+* 3.1.1 Building "on-site" data quality check. **Completed and deployed (100%)**
+ * [webapp](hub.geosmartcity.eu/map4data/)
  * [wiki](https://github.com/GeoSmartCity-CIP/gsc/wiki/GSC-Building-on-site-check)
-* 3.1.2 Estimation of energy performance of buildings. **On development. Alpha version**
+* 3.1.2 Estimation of energy performance of buildings. **Completed and deployed (100%)**
+ * [test (gs:EnergyPerformance)](http://hub.geosmartcity.eu/geoserver/web/?wicket:bookmarkablePage=:org.geoserver.wps.web.WPSRequestBuilder)
  * [wiki](https://github.com/GeoSmartCity-CIP/gsc/wiki/GSC-Estimation-of-EP)
-* 3.1.3 Buildings CO2 emissions estimation. **On research**
+* 3.1.3 Buildings CO2 emissions estimation. **To be completed (50%)**
  * [wiki](https://github.com/GeoSmartCity-CIP/gsc/wiki/GSC-Estimation-of-CO2)
-* 3.1.4 Heat consumption dashboard. **On research**
+* 3.1.4 Heat consumption dashboard. **To be completed (80%)**
+ * [test](http://coreweb1.coremed.it/navigatore-fotocartografico-gsc-plugin/testService.html)
  * [wiki](https://github.com/GeoSmartCity-CIP/gsc/wiki/GSC-Heat-consumption-dashboard)
-* 3.1.5 Green energy report. **On research**
+* 3.1.5 Green energy report. **To be completed (50%)**
  * [wiki](https://github.com/GeoSmartCity-CIP/gsc/wiki/GSC-GE-Report)
-* 3.1.6 Upload of future buildings dataset. **On development. Alpha version**
+* 3.1.6 Upload of future buildings dataset. **Completed and deployed (100%)**
+ * [test](http://hub.geosmartcity.eu/building/)
  * [wiki](https://github.com/GeoSmartCity-CIP/gsc/wiki/GSC-Upload-of-future-buildings-dataset)
-* 3.1.7 Solar potential calculation. **On development. Alpha version**
+* 3.1.7 Solar potential calculation. **Completed and deployed (100%)**
+ * [test (gsc:SolarPotential)](http://hub.geosmartcity.eu/geoserver/web/?wicket:bookmarkablePage=:org.geoserver.wps.web.WPSRequestBuilder) 
  * [wiki](https://github.com/GeoSmartCity-CIP/gsc/wiki/GSC-solar-potential-calculation)
-* 3.1.8 Zero-balance layer. **On development. Alpha version**
+* 3.1.8 Zero-balance layer. **To be completed (50%)**
  * [wiki](https://github.com/GeoSmartCity-CIP/gsc/wiki/GSC-Zero-balance-layer)
-* 3.1.9 Multilingual Address Geocoding. **Releasing. RC version**
+* 3.1.9 Multilingual Address Geocoding. **Completed and deployed (100%)**
  * [wiki](https://github.com/GeoSmartCity-CIP/gsc/wiki/Multilingual-Address-Geocoding)
-* 3.1.10 Green preferences and routing. **Releasing. RC version** 
+* 3.1.10 Green preferences and routing. **Completed and deployed (100%)** 
  * [test](http://hub.geosmartcity.eu/routing-preferences/testService.jsp) 
  * [wiki](https://github.com/GeoSmartCity-CIP/gsc/wiki/Routing-Preferences)
-* 3.1.11 Comment and save green rout. **On development** 
+* 3.1.11 Comment and save green route **On development (50%)** 
  * [wiki](https://github.com/GeoSmartCity-CIP/gsc/wiki/GSC-Comment-save-green-route)
-* 3.1.12 Next departure time. **Releasing. RC version** 
+* 3.1.12 Next departure time. **Completed and deployed (100%)** 
  * [wiki](https://github.com/GeoSmartCity-CIP/gsc-opentripplanner/wiki/GSC---Next-departure-time)
-* 3.1.13 Drive to park. **Releasing. RC version** 
+* 3.1.13 Drive to park. **Completed and deployed (100%)** 
  * [test](http://hub.geosmartcity.eu/opentripplanner/) 
  * [wiki](https://github.com/GeoSmartCity-CIP/gsc-opentripplanner/wiki/GSC-Drive-to-park)
-* 3.1.14 OpenStreetMap export. **On research**
+* 3.1.14 OpenStreetMap export. **On development**
  * export to .OSM format (service to be started in March)
  * [wiki](https://github.com/GeoSmartCity-CIP/gsc-opentripplanner/wiki/GSC-OSM-export)
 
