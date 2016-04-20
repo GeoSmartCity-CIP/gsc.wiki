@@ -13,11 +13,11 @@ The output will be a map to be made available as WMS and WFS layer, with predefi
 
 **Work done**
 
-Research
+Development drafted
 
 **Work remaining**
 
-Development and deployment
+Deployment on hub.geosmartcity.eu as Geoserver WPS service
 
 **Current issues**
 
