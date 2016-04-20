@@ -10,11 +10,11 @@ The Heat consumption dashboard will consist of diagrams and maps to access, disc
 
 **Work done**
 
-Research
+Development as RESTful service based on JSON documents
 
 **Work remaining**
 
-Development and deployment
+Deployment on hub.geosmartcity.eu as servlet in Tomcat
 
 **Current issues**
 
