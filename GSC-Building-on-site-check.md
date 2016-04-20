@@ -9,7 +9,7 @@ On-site data quality check are performed using WFS-T services, on top of GeoSmar
 
 **Work done**
 
-Development completed, with mobile client app available on https://play.google.com/store/apps/details?id=it.sinergis.geosmartcity.map4data
+Development already available from SUNSHINE project, new configuration with GSC "Buildings" data model implemented on PostGIS database (hub.geosmartcity.eu), new mobile client app version configured for Marousi, Oeiras and Reggio, available on https://play.google.com/store/apps/details?id=it.sinergis.geosmartcity.map4data
 
 **Work remaining**
 
