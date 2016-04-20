@@ -7,7 +7,7 @@ Estimation of buildings energy need (in kWh/m2*year) based on physical/thermal p
 
 **Work done**
 
-Completed
+Completed. Based on a previous version of algorithm implemented in Sunshine project, based on a scheduled Kettle procedure at database level. The development and extension made in GeoSmartCity has been focused on WPS interface implementation, based on GeoServer.
 
 **Work remaining**
 
