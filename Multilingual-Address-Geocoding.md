@@ -7,11 +7,12 @@ Multilingual Address Geocoding will be used to retrieve the location of one or m
 
 **Work done**
 
-The development of the service has been completed.
+The development of the service has been completed, the service has been deployed on hub.geosmartcity.eu. 
+Testing address with example of address from OSM: http://hub.geosmartcity.eu/geosmartcitygeocoding/resources/MyRestService/getturkuaddress/address=Katariina
 
 **Work remaining**
 
-Deployment on hub.geosmartcity and integrated test.
+Integrated test at pilot client level.
 
 **Current issues**
 
