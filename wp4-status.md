@@ -39,7 +39,7 @@
  * [test](http://hub.geosmartcity.eu/opentripplanner/) 
  * [wiki](https://github.com/GeoSmartCity-CIP/gsc-opentripplanner/wiki/GSC-Drive-to-park)
 * 3.1.14 OpenStreetMap export. **On development**
- * export to .OSM format (service to be started in March)
+ * export to .OSM format (service started in March)
  * [wiki](https://github.com/GeoSmartCity-CIP/gsc-opentripplanner/wiki/GSC-OSM-export)
 
 
