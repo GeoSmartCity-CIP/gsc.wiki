@@ -22,7 +22,7 @@
  * [test](http://hub.geosmartcity.eu/building/)
  * [wiki](https://github.com/GeoSmartCity-CIP/gsc/wiki/GSC-Upload-of-future-buildings-dataset)
 * 3.1.7 Solar potential calculation. **Completed and deployed (100%)**
- * [test (gsc:SolarPotential)](http://hub.geosmartcity.eu/geoserver/web/?wicket:bookmarkablePage=:org.geoserver.wps.web.WPSRequestBuilder) 
+ * [test (gsc:SolarPotentialCalculation)](http://hub.geosmartcity.eu/geoserver/web/?wicket:bookmarkablePage=:org.geoserver.wps.web.WPSRequestBuilder) 
  * [wiki](https://github.com/GeoSmartCity-CIP/gsc/wiki/GSC-solar-potential-calculation)
 * 3.1.8 Zero-balance layer. **To be completed (50%)**
  * [wiki](https://github.com/GeoSmartCity-CIP/gsc/wiki/GSC-Zero-balance-layer)
