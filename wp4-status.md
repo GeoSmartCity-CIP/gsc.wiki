@@ -25,6 +25,7 @@
 * 3.1.7 Solar potential calculation. **Completed and deployed (100%)**
  * [test (gsc:SolarPotentialCalculation)](http://hub.geosmartcity.eu/geoserver/web/?wicket:bookmarkablePage=:org.geoserver.wps.web.WPSRequestBuilder) 
  * [wiki](https://github.com/GeoSmartCity-CIP/gsc/wiki/GSC-solar-potential-calculation)
+ * [source] (https://github.com/GeoSmartCity-CIP/gsc/tree/develop/wps/solarCalculation)
 * 3.1.8 Zero-balance layer. **To be completed (50%)**
  * [wiki](https://github.com/GeoSmartCity-CIP/gsc/wiki/GSC-Zero-balance-layer)
 * 3.1.9 Multilingual Address Geocoding. **Completed and deployed (100%)**
