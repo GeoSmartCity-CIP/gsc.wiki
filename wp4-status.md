@@ -36,7 +36,7 @@
  * [wiki](https://github.com/GeoSmartCity-CIP/gsc/wiki/GSC-Comment-save-green-route)
 * 3.1.12 Next departure time. **Completed and deployed (100%)** 
  * [wiki](https://github.com/GeoSmartCity-CIP/gsc-opentripplanner/wiki/GSC---Next-departure-time)
- * [soruce] (https://github.com/GeoSmartCity-CIP/gsc-opentripplanner)
+ * [source] (https://github.com/GeoSmartCity-CIP/gsc-opentripplanner)
 * 3.1.13 Drive to park. **Completed and deployed (100%)** 
  * [test](http://hub.geosmartcity.eu/opentripplanner/) 
  * [wiki](https://github.com/GeoSmartCity-CIP/gsc-opentripplanner/wiki/GSC-Drive-to-park)
