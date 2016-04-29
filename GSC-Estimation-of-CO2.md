@@ -33,3 +33,7 @@ The estimation of the tons of CO2 emissions will be performed using the standard
 
 As result of the computation a FeatureCollection is returned. 
 It contains the same properties of input plus co2_amount and co2_uom.
+
+## Test case
+
+The simplest way to test the service can be the wps demo service that is provided by geoserver, at the following addressed: http://hub.geosmartcity.eu/geoserver/web/?wicket:bookmarkablePage=:org.geoserver.wps.web.WPSRequestBuilder and choose gsc:BuildingCo2EmissionsEstimation
