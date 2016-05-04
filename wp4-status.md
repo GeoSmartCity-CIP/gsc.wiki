@@ -25,6 +25,7 @@
 * 3.1.6 Upload of future buildings dataset. **Completed and deployed (100%)**
  * [test](http://hub.geosmartcity.eu/building/)
  * [wiki](https://github.com/GeoSmartCity-CIP/gsc/wiki/GSC-Upload-of-future-buildings-dataset)
+ * [source](https://github.com/GeoSmartCity-CIP/gsc/tree/develop/upload-future-buildings)
 * 3.1.7 Solar potential calculation. **Completed and deployed (100%)**
  * [test (gsc:SolarPotentialCalculation)](http://hub.geosmartcity.eu/geoserver/web/?wicket:bookmarkablePage=:org.geoserver.wps.web.WPSRequestBuilder) 
  * [wiki](https://github.com/GeoSmartCity-CIP/gsc/wiki/GSC-solar-potential-calculation)
