@@ -15,7 +15,7 @@
  * [wiki](https://github.com/GeoSmartCity-CIP/gsc/wiki/GSC-Estimation-of-EP)
  * [source] (https://github.com/GeoSmartCity-CIP/gsc/tree/develop/wps/energyPerformance)
 * 3.1.3 Buildings CO2 emissions estimation. **Completed and deployed (100%)**
- * [test](http://hub.geosmartcity.eu/test-wps/)
+ * [test (Buildings CO2 emissions estimation)](http://hub.geosmartcity.eu/test-wps/)
  * [wiki](https://github.com/GeoSmartCity-CIP/gsc/wiki/GSC-Estimation-of-CO2)
  * [source] (https://github.com/GeoSmartCity-CIP/gsc/tree/develop/wps/estimationCo2)
 * 3.1.4 Heat consumption dashboard. **To be completed (80%)**
@@ -28,7 +28,7 @@
  * [wiki](https://github.com/GeoSmartCity-CIP/gsc/wiki/GSC-Upload-of-future-buildings-dataset)
  * [source](https://github.com/GeoSmartCity-CIP/gsc/tree/develop/upload-future-buildings)
 * 3.1.7 Solar potential calculation. **Completed and deployed (100%)**
- * [test](http://hub.geosmartcity.eu/test-wps/) 
+ * [test (Solar potential calculation)](http://hub.geosmartcity.eu/test-wps/) 
  * [wiki](https://github.com/GeoSmartCity-CIP/gsc/wiki/GSC-solar-potential-calculation)
  * [source] (https://github.com/GeoSmartCity-CIP/gsc/tree/develop/wps/solarCalculation)
 * 3.1.8 Zero-balance layer. **To be completed (50%)**
