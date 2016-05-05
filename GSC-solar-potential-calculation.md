@@ -39,5 +39,6 @@ As result of the computation a getMap request is returned with the url for the r
 
 **Test case**
 
-To testing the process click this link http://hub.geosmartcity.eu/test-wps/ and choose "Solar potential calculation"
-
+To testing the process click this link http://hub.geosmartcity.eu/test-wps/ and choose "Solar potential calculation".
+If you want to receive an email when the process ends: in the first input-text you must write the email address.
+For know the progress for the process it is possible to click the link "Verify status".
