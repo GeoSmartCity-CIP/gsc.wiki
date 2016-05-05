@@ -36,4 +36,4 @@ It contains the same properties of input plus co2_amount and co2_uom.
 
 ## Test case
 
-The simplest way to test the service can be the wps demo service that is provided by geoserver, at the following addressed: http://hub.geosmartcity.eu/geoserver/web/?wicket:bookmarkablePage=:org.geoserver.wps.web.WPSRequestBuilder and choose gsc:BuildingCo2EmissionsEstimation
+To testing the process click this link http://hub.geosmartcity.eu/test-wps/ and choose "Buildings CO2 emissions estimation".
