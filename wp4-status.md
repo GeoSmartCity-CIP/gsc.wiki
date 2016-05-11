@@ -41,7 +41,7 @@
  * [test](http://hub.geosmartcity.eu/routing-preferences/testService.jsp) 
  * [wiki](https://github.com/GeoSmartCity-CIP/gsc/wiki/Routing-Preferences)
  * [source] (https://github.com/GeoSmartCity-CIP/gsc/tree/develop/routing-preferences)
- * [test] (http://hub.geosmartcity.eu/opentripplanner/)
+ * [OSM] (http://hub.geosmartcity.eu/opentripplanner/)
 * 3.1.11 Comment and save green route **On development (50%)** 
  * [wiki](https://github.com/GeoSmartCity-CIP/gsc/wiki/GSC-Comment-save-green-route)
 * 3.1.12 Next departure time. **Completed and deployed (100%)**
