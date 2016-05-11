@@ -57,7 +57,7 @@
  * [wiki](https://github.com/GeoSmartCity-CIP/gsc-opentripplanner/wiki/GSC-OSM-export)
 * 3.1.15 Geo-fence service. **Dismissed**
 * 3.1.16 Linked open geodata in GreenEnergy scenario. **On development (50%)**
-
+* Routing service 
 
 ## Underground
 
