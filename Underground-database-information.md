@@ -1,6 +1,7 @@
 ## Scenario: Field work verification and correction of underground database information
  
-Service for Field work verification and correction of both graphics and information about objects, developed from scratch
+Service for Field work verification and correction of information about objects, developed from scratch
+![Schema](https://i.imgur.com/0PUTVkj.png)
  
 ## Work done
 Solution has been choosen - dedicated table on PostGIS to be used for saving/updating edits via WFS-T.
