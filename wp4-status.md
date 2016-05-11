@@ -11,7 +11,7 @@
  * [source services] (https://github.com/GeoSmartCity-CIP/map4data-backend)
  * [source app] (https://github.com/GeoSmartCity-CIP/map4data-app)
 * 3.1.2 Estimation of energy performance of buildings. **Completed and deployed (100%)**
- * [test (gsc:EnergyPerformanceWPS)](http://hub.geosmartcity.eu/geoserver/web/?wicket:bookmarkablePage=:org.geoserver.wps.web.WPSRequestBuilder)
+ * [test (gsc:EnergyPerformanceWPS)](http://hub.geosmartcity.eu/test-wps/)
  * [wiki](https://github.com/GeoSmartCity-CIP/gsc/wiki/GSC-Estimation-of-EP)
  * [source] (https://github.com/GeoSmartCity-CIP/gsc/tree/develop/wps/energyPerformance)
 * 3.1.3 Buildings CO2 emissions estimation. **Completed and deployed (100%)**
