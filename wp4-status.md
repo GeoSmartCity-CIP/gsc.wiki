@@ -38,10 +38,10 @@
  * [wiki](https://github.com/GeoSmartCity-CIP/gsc/wiki/Multilingual-Address-Geocoding)
  * [source] (https://github.com/GeoSmartCity-CIP/gsc-multilingual-address-geocoding)
 * 3.1.10 Green preferences and routing. **Completed and deployed (100%)** 
+ * [OSM] (http://hub.geosmartcity.eu/opentripplanner/)
  * [test](http://hub.geosmartcity.eu/routing-preferences/testService.jsp) 
  * [wiki](https://github.com/GeoSmartCity-CIP/gsc/wiki/Routing-Preferences)
  * [source] (https://github.com/GeoSmartCity-CIP/gsc/tree/develop/routing-preferences)
- * [OSM] (http://hub.geosmartcity.eu/opentripplanner/)
 * 3.1.11 Comment and save green route **On development (50%)** 
  * [wiki](https://github.com/GeoSmartCity-CIP/gsc/wiki/GSC-Comment-save-green-route)
 * 3.1.12 Next departure time. **Completed and deployed (100%)**
