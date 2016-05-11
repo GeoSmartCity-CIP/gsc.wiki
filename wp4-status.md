@@ -33,7 +33,7 @@
  * [source] (https://github.com/GeoSmartCity-CIP/gsc/tree/develop/wps/solarCalculation)
 * 3.1.8 Zero-balance layer. **To be completed (50%)**
  * [wiki](https://github.com/GeoSmartCity-CIP/gsc/wiki/GSC-Zero-balance-layer)
-* 3.1.9 Multilingual Address Geocoding. **Completed and deployed (100%)**
+* 3.1.9 Multilingual Address Geocoding. **Completed and deployed (50%)**
  * [test](http://hub.geosmartcity.eu/geocodingclient/client.jsp) 
  * [wiki](https://github.com/GeoSmartCity-CIP/gsc/wiki/Multilingual-Address-Geocoding)
  * [source] (https://github.com/GeoSmartCity-CIP/gsc-multilingual-address-geocoding)
