@@ -41,14 +41,15 @@
  * [test](http://hub.geosmartcity.eu/routing-preferences/testService.jsp) 
  * [wiki](https://github.com/GeoSmartCity-CIP/gsc/wiki/Routing-Preferences)
  * [source] (https://github.com/GeoSmartCity-CIP/gsc/tree/develop/routing-preferences)
+ * [test] (http://hub.geosmartcity.eu/opentripplanner/)
 * 3.1.11 Comment and save green route **On development (50%)** 
  * [wiki](https://github.com/GeoSmartCity-CIP/gsc/wiki/GSC-Comment-save-green-route)
-* 3.1.12 Next departure time. **Completed and deployed (100%)** 
+* 3.1.12 Next departure time. **Completed and deployed (100%)**
  * [test] (http://hub.geosmartcity.eu/opentripplanner/nextDepartureTimeTestService.html)
  * [wiki](https://github.com/GeoSmartCity-CIP/gsc-opentripplanner/wiki/GSC---Next-departure-time)
  * [source] (https://github.com/GeoSmartCity-CIP/gsc-opentripplanner)
-* 3.1.13 Drive to park. **Completed and deployed (100%)** 
- * [client test](http://hub.geosmartcity.eu/opentripplanner/) 
+* 3.1.13 Drive to park. **Completed and deployed (100%)**
+ * [client test](http://hub.geosmartcity.eu/opentripplanner/)
  * [test service] (http://hub.geosmartcity.eu/opentripplanner/driveToParkTestService.html)
  * [wiki](https://github.com/GeoSmartCity-CIP/gsc-opentripplanner/wiki/GSC-Drive-to-park)
  * [source] (https://github.com/GeoSmartCity-CIP/gsc-opentripplanner)
