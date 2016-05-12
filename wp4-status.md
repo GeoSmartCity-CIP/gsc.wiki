@@ -68,10 +68,8 @@
  * [wiki](https://github.com/GeoSmartCity-CIP/crowd-sourcing/wiki)
 * 3.2.4 Field work verification and correction of underground database information. **On development. (50%)**
  * [wiki](https://github.com/GeoSmartCity-CIP/gsc/wiki/underground-database-information)
-* 3.2.5 Creation and sharing of personalized maps by adding layers from different sources. **Dismissed**
 * 3.2.6 Field work orientation through augmented-reality and POIs. **Proof of concept. On research (70%)**
  * [wiki](https://github.com/GeoSmartCity-CIP/gsc-ar)
-* 3.2.7 Analysis of interaction between environmental hazards and underground networks. **Dismissed**
 * 3.2.8 Tracing of sewage network **Proof of concept (65%)**
  * [wiki](https://github.com/GeoSmartCity-CIP/gsc/wiki/Tracing-of-sewage-network)
 * 3.2.9 Use of GIS and SCADA information for water networks planning. **Completed and deployed Beta versión. (99%)**
