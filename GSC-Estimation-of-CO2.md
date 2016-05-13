@@ -7,7 +7,7 @@ Similarly to the estimation of the energy performance, the calculation of the CO
 
 **Work done**
 
-Technical analysis and development as WPS operation (Geoserver) with calculation at database level (PostreSQL/PostGIS)
+Technical analysis and development as WPS operation (Geoserver) with calculation at database level (PostreSQL/PostGIS).
 Deployment on hub.geosmartcity.eu as GeoServer WPS
 
 **Work remaining**
