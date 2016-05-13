@@ -23,7 +23,7 @@ Estimation of energy performance for buildings with different usage (e.g. office
 The model estimate energy need (in kWh/m2*year) of residential buildings  based on physical/thermal properties like age of construction, hegth, building type,.... and thermal propierties based on TABULA project. 
 
 The estimation of the energy neeeded at building level will be performed using the standard wps request. The request take as input the following information.
-* **layer**: contain the FeatureCollection of the buildings layer 
+* **layer**: contain the FeatureCollection of the buildings layer (can be used a wfs FeatureCollection, or a predefined layer already published by geoserver)
 * **climaticZone**: it contains the codename of the tabula climatc zone defined by tabula that is used to compute the energy performace of buildings
 * **begin**: name of the attribute that contains the beging construction year of buildings (not mandatory)
 * **end**: name of the attribute that contains the end construction year of buildings (mandatory). If the begin filed is use the data consodered by the computation i the midle of the 2 values.
