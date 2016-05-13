@@ -24,12 +24,12 @@ Similarly to the estimation of the energy performance, the calculation of the CO
 
 The estimation of the tons of CO2 emissions will be performed using the standard wps request. The request takes as input the following information:
 * **buildings**: the gml from getFeature of buildings layer.
-* **fieldIsConsumption**: Field name that indicates if input is the consumption (default: is_consumption)
-* **fieldEnergyAmount**: Field name that indicates the energy amount (default: energy_amount)
-* **fieldEnergyUom**: Field name that indicates the unit of measure for energy (default: energy_uom)
-* **fieldLocation**: Field name that indicates the location (default: location_city)
-* **fieldFuel**: Field name that indicates the fuel. Fuel is mandatory if the input is consumption (default: fuel)
-* **fieldYear**: Field name that indicates the year (default: year)
+* **fieldIsConsumption**: Field name that indicates if input is the consumption (default: is_consumption).
+* **fieldEnergyAmount**: Field name that indicates the energy amount (default: energy_amount).
+* **fieldEnergyUom**: Field name that indicates the unit of measure for energy (default: energy_uom).
+* **fieldLocation**: Field name that indicates the location (default: location_city).
+* **fieldFuel**: Field name that indicates the fuel. Fuel is mandatory if the input is consumption (default: fuel).
+* **fieldYear**: Field name that indicates the year (default: year).
 
 As result of the computation a FeatureCollection is returned. 
 It contains the same properties of input plus co2_amount and co2_uom.
