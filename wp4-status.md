@@ -34,7 +34,9 @@
 * 3.1.8 Zero-balance layer. **To be completed (50%)**
  * [wiki](https://github.com/GeoSmartCity-CIP/gsc/wiki/GSC-Zero-balance-layer)
 * 3.1.9 Multilingual Address Geocoding. **Completed and deployed (90%)**
- * [test](http://hub.geosmartcity.eu/geocodingclient/client.jsp) 
+ * [test Turku](http://hub.geosmartcity.eu/geocodingclient/turkuclient.jsp) 
+ * [test Marousi](http://hub.geosmartcity.eu/geocodingclient/marousiclient.jsp) 
+ * [test Girona](http://hub.geosmartcity.eu/geocodingclient/gironaclient.jsp) 
  * [wiki](https://github.com/GeoSmartCity-CIP/gsc/wiki/Multilingual-Address-Geocoding)
  * [source] (https://github.com/GeoSmartCity-CIP/gsc-multilingual-address-geocoding)
 * 3.1.10 Green preferences and routing. **Completed and deployed (100%)** 
