@@ -30,12 +30,9 @@ The service is provided using the WPS standard. The implementation is based on t
 
 The estimation will be performed using the standard wps request. The request takes as input the following information:
 
-**solarPotential**: the raster for solar potential (not required, if the layer is unique and cotain both attributes (solar potential, and estimated electricity consumption).
-
-**buildings**: The vector layer for buildings with energy consumption [Required]
-
-**paramElectricityConsumption**: The name of parameter for electricity energy consumption [Required]
-
-**paramSolarPotential**: The name of parameter for solar potential (if the layer are unique and containing both attributes)
+*  **solarPotential**: the raster for solar potential (not required, if the layer is unique and cotain both attributes (solar potential, and estimated electricity consumption).
+* **buildings**: The vector layer for buildings with energy consumption [Required]
+* **paramElectricityConsumption**: The name of parameter for electricity energy consumption [Required]
+* **paramSolarPotential**: The name of parameter for solar potential (if the layer are unique and containing both attributes)
 
 As result of the computation a getMap request is returned with the url for the raster. The layer is uploaded on Geoserver
