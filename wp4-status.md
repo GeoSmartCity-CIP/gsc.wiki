@@ -31,8 +31,10 @@
  * [test (Solar potential calculation)](http://hub.geosmartcity.eu/test-wps/) 
  * [wiki](https://github.com/GeoSmartCity-CIP/gsc/wiki/GSC-solar-potential-calculation)
  * [source] (https://github.com/GeoSmartCity-CIP/gsc/tree/develop/wps/solarCalculation)
-* 3.1.8 Zero-balance layer. **To be completed (50%)**
+* 3.1.8 Zero-balance layer. **Completed and deployed (100%)**
+ * [test (Zero balance calculation)](http://hub.geosmartcity.eu/test-wps/) 
  * [wiki](https://github.com/GeoSmartCity-CIP/gsc/wiki/GSC-Zero-balance-layer)
+ * [source] (https://github.com/GeoSmartCity-CIP/gsc/tree/develop/wps/solarCalculation)
 * 3.1.9 Multilingual Address Geocoding. **Completed and deployed (90%)**
  * [test Turku](http://hub.geosmartcity.eu/geocodingclient/turkuclient.jsp) 
  * [test Marousi](http://hub.geosmartcity.eu/geocodingclient/marousiclient.jsp) 
