@@ -35,7 +35,7 @@
  * [test (Zero balance calculation)](http://hub.geosmartcity.eu/test-wps/) 
  * [wiki](https://github.com/GeoSmartCity-CIP/gsc/wiki/GSC-Zero-balance-layer)
  * [source] (https://github.com/GeoSmartCity-CIP/gsc/tree/develop/wps/solarCalculation)
-* 3.1.9 Multilingual Address Geocoding. **Completed and deployed (90%)**
+* 3.1.9 Multilingual Address Geocoding. **Completed and deployed (100%)**
  * [test Turku](http://hub.geosmartcity.eu/geocodingclient/turkuclient.jsp) 
  * [test Marousi](http://hub.geosmartcity.eu/geocodingclient/marousiclient.jsp) 
  * [test Girona](http://hub.geosmartcity.eu/geocodingclient/gironaclient.jsp) 
@@ -65,7 +65,7 @@
 * 3.1.16 Linked open geodata in GreenEnergy scenario. **On development (50%)**
  * [source] (https://github.com/GeoSmartCity-CIP/gsc/tree/develop/rdf-generator)
  * [wiki] (https://github.com/GeoSmartCity-CIP/gsc/wiki/GSC---RDF---Generator)
-* Routing service: **To be implemented (0% - wfs avaiable)**
+* Routing service: **On development (50% - wfs avaiable )**
  * [wiki](https://github.com/GeoSmartCity-CIP/gsc-opentripplanner/wiki/GSC-RoutingService)
 
 ## Underground
