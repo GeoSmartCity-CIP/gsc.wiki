@@ -64,7 +64,7 @@
 * 3.1.16 Linked open geodata in GreenEnergy scenario. **On development (50%)**
  * [source] (https://github.com/GeoSmartCity-CIP/gsc/tree/develop/rdf-generator)
  * [wiki] (https://github.com/GeoSmartCity-CIP/gsc/wiki/GSC---RDF---Generator)
-* Routing service: **On development (50% - wfs avaiable )**
+* Routing service: **On development (50%)**
  * [wiki](https://github.com/GeoSmartCity-CIP/gsc-opentripplanner/wiki/GSC-RoutingService)
 
 ## Underground
