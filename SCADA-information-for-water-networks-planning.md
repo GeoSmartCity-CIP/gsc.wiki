@@ -81,7 +81,7 @@ This project is managed with Maven. Simply run `mvn clean install` to create a d
 Here you can find some information that relates to the distributions of the 52°North SOS.
 
 #### Download
-The latest release of 52°North SOS can be downloaded from this website: http://52north.org/downloads/sensor-web/sos
+The latest release of 52°North SOS can be downloaded from this website: http://52north.org/communities/sensorweb/sos/
 
 #### Contents
   * `/src` :   The source files of this 52°North SOS extension
