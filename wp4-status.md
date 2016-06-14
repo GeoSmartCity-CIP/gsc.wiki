@@ -71,7 +71,7 @@
 
 * 3.2.3 Geo crowd-sensing platform. **On development. Beta versión. (80%)**
  * [wiki](https://github.com/GeoSmartCity-CIP/crowd-sourcing/wiki)
- * [test] 
+ * [test](http://geo.mapshakers.com:222/websites/gsc-client/test/cs/)
  * [source](https://github.com/GeoSmartCity-CIP/crowd-sourcing/)
 * 3.2.4 Field work verification and correction of underground database information. **On development. (50%)**
  * [wiki](https://github.com/GeoSmartCity-CIP/gsc/wiki/underground-database-information)
