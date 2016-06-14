@@ -61,7 +61,7 @@
 * 3.1.14 OpenStreetMap export. **Completed (100%)**
  * [wiki](https://github.com/GeoSmartCity-CIP/gsc-opentripplanner/wiki/GSC-OSM-export)
 * 3.1.15 Geo-fence service. **Dismissed**
-* 3.1.16 Linked open geodata in GreenEnergy scenario. **On development (50%)**
+* 3.1.16 Linked open geodata in GreenEnergy scenario. **Completed and deployed (100%)**
  * [source] (https://github.com/GeoSmartCity-CIP/gsc/tree/develop/rdf-generator)
  * [wiki] (https://github.com/GeoSmartCity-CIP/gsc/wiki/GSC---RDF---Generator)
 * Routing service: **On development (50%)**
