@@ -88,8 +88,8 @@
 * 3.2.9 Use of GIS and SCADA information for water networks planning. **Completed and deployed Beta versión. (99%)**
  * [wiki](https://github.com/GeoSmartCity-CIP/gsc/wiki/SCADA-information-for-water-networks-planning)
  * [test] 
- * [source]
+ * [source](https://github.com/52North/SOS/tree/feature/dynamic_observable_objects)
 * 3.2.10 Use of GIS, Hydraulic models and simulations for water networks planning. **Completed and deployed Beta versión. (99%)**
  * [wiki](https://github.com/GeoSmartCity-CIP/gsc/wiki/Hydraulic-models-and-simulations-for-water-networks-planning)
- * [test] 
- * [source]
+ * [test]
+ * [source](https://github.com/52North/SOS/tree/feature/dynamic_observable_objects)
