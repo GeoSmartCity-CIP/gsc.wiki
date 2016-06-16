@@ -80,7 +80,7 @@
 * 3.2.6 Field work orientation through augmented-reality and POIs. **Proof of concept. On research (70%)**
  * [wiki](https://github.com/GeoSmartCity-CIP/gsc-ar)
  * [test] 
- * [source]
+ * [source](https://github.com/GeoSmartCity-CIP/gsc-ar)
 * 3.2.8 Tracing of sewage network **Proof of concept (65%)**
  * [wiki](https://github.com/GeoSmartCity-CIP/gsc/wiki/Tracing-of-sewage-network)
  * [test] 
