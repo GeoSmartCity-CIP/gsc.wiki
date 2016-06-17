@@ -23,9 +23,6 @@ As part of the project Geosmartcity the application is designed to produce an RD
 Geosmartcity Ontology is published at the web address:
 http://hub.geosmartcity.eu/semantic/ontologies/EnergyCertificates/1.0/EnergyCertificates.owl
 
-RDF-Generator is published at the web address:
-http://hub.geosmartcity.eu/rdf-generator/
-
 Virtuoso is published at the web address:
 http://hub.geosmartcity.eu/conductor
 
@@ -47,6 +44,9 @@ _:xx SEMANCO:building_HeightValue ?heightValue .
 <http://hub.geosmartcity.eu/semantic/resource/UE003> SEMANCO:hasConservation_State _:zz .
 _:zz SEMANCO:conservation_StateValue ?conservationState .
 }
+
+RDF-Generator is published at the web address:
+http://hub.geosmartcity.eu/rdf-generator/
 
 The service can be queried with three different modes:
 * **Mode One - without filter**:
