@@ -26,6 +26,9 @@ http://hub.geosmartcity.eu/semantic/ontologies/EnergyCertificates/1.0/EnergyCert
 Virtuoso is published at the web address:
 http://hub.geosmartcity.eu/conductor
 
+Virtuoso SPARQL endpoint is published at the web address:
+http://hub.geosmartcity.eu/sparql
+
 An example query on Virtuoso SPARQL endpoint:
 
 PREFIX SEMANCO: <http://semanco-tools.eu/ontology-releases/eu/semanco/ontology/SEMANCO/SEMANCO.owl#>
