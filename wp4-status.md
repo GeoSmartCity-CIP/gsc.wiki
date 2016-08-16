@@ -78,7 +78,7 @@
  * [wiki](https://github.com/GeoSmartCity-CIP/gsc/wiki/underground-database-information)
  * [test] 
  * [source]
-* 3.2.6 Field work orientation through augmented-reality and POIs. **Proof of concept. Waiting for data availability to finalize XSLT scripts (70%)**
+* 3.2.6 Field work orientation through augmented-reality and POIs. **Proof of concept. Waiting for data availability to finalize XSLT scripts (90%)**
  * [wiki](https://github.com/GeoSmartCity-CIP/gsc-ar)
  * [test] 
  * [source](https://github.com/GeoSmartCity-CIP/gsc-ar)
