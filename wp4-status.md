@@ -82,10 +82,10 @@
  * [wiki](https://github.com/GeoSmartCity-CIP/gsc-ar)
  * [test] 
  * [source](https://github.com/GeoSmartCity-CIP/gsc-ar)
-* 3.2.8 Tracing of sewage network **Proof of concept (65%)**
+* 3.2.8 Tracing of sewage network **Development complete (90%)**
  * [wiki](https://github.com/GeoSmartCity-CIP/gsc/wiki/Tracing-of-sewage-network)
  * [test] 
- * [source]
+ * [source](https://github.com/GeoSmartCity-CIP/vmm-gsc-tracing-services)
 * 3.2.9 Use of GIS and SCADA information for water networks planning. **Completed and deployed Beta versión. (99%)**
  * [wiki](https://github.com/GeoSmartCity-CIP/gsc/wiki/SCADA-information-for-water-networks-planning)
  * [test] 
