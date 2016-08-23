@@ -2,8 +2,8 @@
  
 > Description: Select a single node as the starting point for upstream and/or downstream tracing along the connected sewage network. Return a list sewage pipes traversed during the trace; in no particular order.
 
-Source repository: [https://github.com/GeoSmartCity-CIP/vmm-gsc-tracing](https://github.com/GeoSmartCity-CIP/vmm-gsc-tracing)
-Status: Preliminary development test
+Source repository: [https://github.com/GeoSmartCity-CIP/vmm-gsc-tracing-services](https://github.com/GeoSmartCity-CIP/vmm-gsc-tracing-services)
+Status: Service implemented; public server not yet operational 
  
 ### Work done
 
@@ -11,18 +11,15 @@ Sample Java source code and tests with sample networks, including double path, p
 JPA mapping to a realistic network stored in PostGIS database, tracing test with this database.
 Short report on single run performance.
 Output available for visualisation in QGIS.
-
+Restful web API with single method to trace upstream or downstream. GeoJSON response.
  
 ### Work remaining
 
-Service API: WPS or REST
-Conditional traversal (parameter input)
-GML or GeoJSON output
+Deploy on server available to public.
  
 ### Current Issues
 
-Synchronisation with other project planning. Further development of tracing wil continue in April 2016.
+None.
 
 ##Details
- [Tracing of sewage network](https://github.com/GeoSmartCity-CIP/vmm-gsc-tracing)   Proof of concept; Development on hold
-Current vision: WPS using GraphT on the backend to perform network traversing.
+ [Tracing of sewage network](https://github.com/GeoSmartCity-CIP/vmm-gsc-tracing-services)  Implementation complete.
