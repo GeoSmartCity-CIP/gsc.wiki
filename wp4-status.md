@@ -58,7 +58,7 @@
  * [test service] (http://hub.geosmartcity.eu/opentripplanner/driveToParkTestService.html)
  * [wiki](https://github.com/GeoSmartCity-CIP/gsc-opentripplanner/wiki/GSC-Drive-to-park)
  * [source] (https://github.com/GeoSmartCity-CIP/gsc-opentripplanner)
-* 3.1.14 OpenStreetMap export. **Completed and deployed (100%)**
+* 3.1.14 OpenStreetMap export. **Dismissed**
  * [wiki](https://github.com/GeoSmartCity-CIP/gsc-opentripplanner/wiki/GSC-OSM-export)
 * 3.1.15 Geo-fence service. **Dismissed**
 * 3.1.16 Linked open geodata in GreenEnergy scenario. **Completed and deployed (100%)**
