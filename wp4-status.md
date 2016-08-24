@@ -18,10 +18,10 @@
  * [test (Buildings CO2 emissions estimation)](http://hub.geosmartcity.eu/test-wps/)
  * [wiki](https://github.com/GeoSmartCity-CIP/gsc/wiki/GSC-Estimation-of-CO2)
  * [source] (https://github.com/GeoSmartCity-CIP/gsc/tree/develop/wps/estimationCo2)
-* 3.1.4 Heat consumption dashboard. **To be completed (100%)**
+* 3.1.4 Heat consumption dashboard. **Completed and deployed (100%)**
  * [test](http://hub.geosmartcity.eu/navigatore-fotocartografico-gsc-plugin/testService.html)
  * [wiki](https://github.com/GeoSmartCity-CIP/gsc/wiki/GSC-Heat-consumption-dashboard)
-* 3.1.5 Green energy report. **To be completed (50%)**
+* 3.1.5 Green energy report. **Completed (90%)**
  * [wiki](https://github.com/GeoSmartCity-CIP/gsc/wiki/GSC-GE-Report)
 * 3.1.6 Upload of future buildings dataset. **Completed and deployed (100%)**
  * [test](http://hub.geosmartcity.eu/building/)
@@ -58,13 +58,13 @@
  * [test service] (http://hub.geosmartcity.eu/opentripplanner/driveToParkTestService.html)
  * [wiki](https://github.com/GeoSmartCity-CIP/gsc-opentripplanner/wiki/GSC-Drive-to-park)
  * [source] (https://github.com/GeoSmartCity-CIP/gsc-opentripplanner)
-* 3.1.14 OpenStreetMap export. **Completed (100%)**
+* 3.1.14 OpenStreetMap export. **Completed and deployed (100%)**
  * [wiki](https://github.com/GeoSmartCity-CIP/gsc-opentripplanner/wiki/GSC-OSM-export)
 * 3.1.15 Geo-fence service. **Dismissed**
 * 3.1.16 Linked open geodata in GreenEnergy scenario. **Completed and deployed (100%)**
  * [source] (https://github.com/GeoSmartCity-CIP/gsc/tree/develop/rdf-generator)
  * [wiki] (https://github.com/GeoSmartCity-CIP/gsc/wiki/GSC---RDF---Generator)
-* Routing service: **Completed (100%)**
+* Routing service: **Completed and deployed (100%)**
  * [test](http://hub.geosmartcity.eu/GironaRouting/)
  * [wiki](https://github.com/GeoSmartCity-CIP/gsc-opentripplanner/wiki/GSC-RoutingService)
 
