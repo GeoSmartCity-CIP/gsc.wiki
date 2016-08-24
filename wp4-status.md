@@ -18,7 +18,7 @@
  * [test (Buildings CO2 emissions estimation)](http://hub.geosmartcity.eu/test-wps/)
  * [wiki](https://github.com/GeoSmartCity-CIP/gsc/wiki/GSC-Estimation-of-CO2)
  * [source] (https://github.com/GeoSmartCity-CIP/gsc/tree/develop/wps/estimationCo2)
-* 3.1.4 Heat consumption dashboard. **To be completed (80%)**
+* 3.1.4 Heat consumption dashboard. **To be completed (100%)**
  * [test](http://hub.geosmartcity.eu/navigatore-fotocartografico-gsc-plugin/testService.html)
  * [wiki](https://github.com/GeoSmartCity-CIP/gsc/wiki/GSC-Heat-consumption-dashboard)
 * 3.1.5 Green energy report. **To be completed (50%)**
