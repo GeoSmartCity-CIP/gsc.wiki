@@ -36,4 +36,4 @@ It contains the same properties of input plus co2_amount and co2_uom.
 
 ## Test case
 
-To testing the process click this link http://hub.geosmartcity.eu/test-wps/ and choose "Buildings CO2 emissions estimation".
+To test the process click this link http://hub.geosmartcity.eu/test-wps/ and choose "Buildings CO2 emissions estimation".
