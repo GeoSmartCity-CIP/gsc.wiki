@@ -10,7 +10,7 @@ Development completed and deployment on hub.geosmartcity.eu
 
 **Work remaining**
 
-Integrated test
+None
 
 **Current issues**
 
