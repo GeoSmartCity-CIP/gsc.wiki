@@ -24,5 +24,7 @@ Adaptation of [Crowd sourcing service] (https://github.com/GeoSmartCity-CIP/crow
 
 The original idea of (WFS-T service) is not applicable due to the need for uploading photos.
 
+**Status**
+_Development of this service is discontinued as Turku pilot doesn't need this functionality any more._
 
 ## Details
