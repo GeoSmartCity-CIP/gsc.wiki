@@ -14,15 +14,15 @@ The idea is to have a standard service layer between data and client, so to allo
 
 **Work done**
 
-On development (based on [Crowd sourcing service] (https://github.com/GeoSmartCity-CIP/crowd-sourcing))
+Analysis proved that [Crowd sourcing service] (https://github.com/GeoSmartCity-CIP/crowd-sourcing) can be reused as it provides common basic functionality. On the other hand, formerly planned WFS-T-based data storage cannot be used, because the service must be able to store images, too.
 
 **Work remaining**
 
-Adaptation of [Crowd sourcing service] (https://github.com/GeoSmartCity-CIP/crowd-sourcing) to Turku requirements
+None, see Status.
 
 **Current issues**
 
-The original idea of (WFS-T service) is not applicable due to the need for uploading photos.
+None.
 
 **Status**
 
