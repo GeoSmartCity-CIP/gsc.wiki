@@ -47,7 +47,7 @@
  * [wiki green preferences](https://github.com/GeoSmartCity-CIP/gsc/wiki/Routing-Preferences)
  * [wiki green routing](https://github.com/GeoSmartCity-CIP/gsc-opentripplanner/wiki/GSC-Multimodal-trip-planning-instructions)
  * [source] (https://github.com/GeoSmartCity-CIP/gsc/tree/develop/routing-preferences)
-* 3.1.11 Comment and save green route **On development (50%)** 
+* 3.1.11 Comment and save green route **Deprecated** 
  * [wiki](https://github.com/GeoSmartCity-CIP/gsc/wiki/GSC-Comment-save-green-route)
 * 3.1.12 Next departure time. **Completed and deployed (100%)**
  * [test] (http://hub.geosmartcity.eu/opentripplanner/nextDepartureTimeTestService.html)
