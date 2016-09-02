@@ -21,6 +21,7 @@
 * 3.1.4 Heat consumption dashboard. **Completed and deployed (100%)**
  * [test](http://hub.geosmartcity.eu/navigatore-fotocartografico-gsc-plugin/testService.html)
  * [wiki](https://github.com/GeoSmartCity-CIP/gsc/wiki/GSC-Heat-consumption-dashboard)
+ * [source] (https://github.com/GeoSmartCity-CIP/gsc/tree/develop/dashboard)
 * 3.1.5 Green energy report. **Completed (90%)**
  * [wiki](https://github.com/GeoSmartCity-CIP/gsc/wiki/GSC-GE-Report)
 * 3.1.6 Upload of future buildings dataset. **Completed and deployed (100%)**
