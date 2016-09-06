@@ -24,7 +24,7 @@
  * [source] (https://github.com/GeoSmartCity-CIP/gsc/tree/develop/dashboard)
 * 3.1.5 Green energy report. **Completed (90%)**
  * [wiki](https://github.com/GeoSmartCity-CIP/gsc/wiki/GSC-GE-Report)
- * [source] (https://github.com/GeoSmartCity-CIP/gsc/tree/develop/dashboard)
+ * [source] (https://github.com/GeoSmartCity-CIP/gsc/tree/develop/report)
 * 3.1.6 Upload of future buildings dataset. **Completed and deployed (100%)**
  * [test](http://hub.geosmartcity.eu/building/)
  * [wiki](https://github.com/GeoSmartCity-CIP/gsc/wiki/GSC-Upload-of-future-buildings-dataset)
