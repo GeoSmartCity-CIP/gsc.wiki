@@ -12,14 +12,15 @@ Status: Service implemented; public server not yet operational
 * Short report on single run performance. 
 * Output available for visualisation in QGIS. 
 * Restful web API to trace upstream or downstream. GeoJSON response.
+* UI component to select node and initiate upstream or downstream trace; integrated in e-envplus/geoadmin interface.
  
 ### Work remaining
 
-Deploy on server available to public.
- 
-### Current Issues
+### Known Issues
 
-None.
+* Sewage network not visible and features info not responding.
+Seems to be layer initialization timing issue. Refreshing the application (several times) can make it work.
+Some (most?) users never experience this issue.
 
 ##Details
  [Tracing of sewage network](https://github.com/GeoSmartCity-CIP/vmm-gsc-tracing-services)  Implementation complete.
