@@ -72,7 +72,7 @@
 
 ## Underground
 
-* 3.2.3 Geo crowd-sensing platform. **On development. Beta versión. (100%)**
+* 3.2.3 Geo crowd-sensing platform. **Completed and deployed (100%)**
  * [wiki](https://github.com/GeoSmartCity-CIP/crowd-sourcing/wiki)
  * [test](http://geo.mapshakers.com:222/websites/gsc-client/test/cs/)
  * [source](https://github.com/GeoSmartCity-CIP/crowd-sourcing/)
@@ -80,7 +80,7 @@
  * [wiki](https://github.com/GeoSmartCity-CIP/gsc/wiki/underground-database-information)
  * [test] 
  * [source]
-* 3.2.6 Field work orientation through augmented-reality and POIs. **Proof of concept. Waiting for data availability to finalize XSLT scripts (90%)**
+* 3.2.6 Field work orientation through augmented-reality and POIs. **Completed (100%)**
  * [wiki](https://github.com/GeoSmartCity-CIP/gsc-ar)
  * [test] 
  * [source](https://github.com/GeoSmartCity-CIP/gsc-ar)
