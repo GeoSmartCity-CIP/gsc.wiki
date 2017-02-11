@@ -1,11 +1,11 @@
-# WP4 Status
+# WP4 Specialized Services
 
 ## General issues
 
 * [Repository conventions to be adopted](../wiki/gsc-repositories). Please read the previous link to understand how **alpha**. **beta** and **rc** is understood.
 
 ## Green energy
-* 3.1.1 Building "on-site" data quality check. **Completed and deployed (100%)**
+* 3.1.1 Building "on-site" data quality check. 
  * [webapp](http://hub.geosmartcity.eu/map4data)
  * [wiki](https://github.com/GeoSmartCity-CIP/gsc/wiki/GSC-Building-on-site-check)
  * [source services] (https://github.com/GeoSmartCity-CIP/map4data-backend)
