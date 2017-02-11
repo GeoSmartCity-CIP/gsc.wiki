@@ -1,4 +1,4 @@
-# WP4 Specialized Services
+# Specialized Services
 
 ## General issues
 
