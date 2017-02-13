@@ -89,7 +89,9 @@ The overarching objective of the specialized services is to provide common re-us
  * [wiki](https://github.com/GeoSmartCity-CIP/gsc/wiki/SCADA-information-for-water-networks-planning)
  * [test] (http://hub.geosmartcity.eu/52n-sos-webapp-tracasa/)
  * [source](https://github.com/52North/SOS/commit/a8f6f0b924203040b375d6ba0d1ee38d67d65e8d)
+ * [example client] (http://geoweb.tracasa.es/geosmartcity/pamplona/)
 * Use of GIS, Hydraulic models and simulations for water networks planning. 
  * [wiki](https://github.com/GeoSmartCity-CIP/gsc/wiki/Hydraulic-models-and-simulations-for-water-networks-planning)
  * [test] (http://hub.geosmartcity.eu/52n-sos-webapp-tracasa/)
  * [source](https://github.com/52North/SOS/commit/7288642b001571e6b5b13319980ab52dfc5d7598)
+ * [example client] (http://geoweb.tracasa.es/geosmartcity/pamplona/)
