@@ -105,8 +105,8 @@ A link to the contributors license agreement and further explanations are availa
 
 ## Future Work
 
-  * Other hydraulic model types can be added (e.g. [SWMM][8] or [HEC-RAS][9] models), new java classes are needed to manage them.
-  * Simulation of models with on-the-fly modifications would be possible implementing a mechanism to notify the changes to the solver.
+  * Other hydraulic model types can be added (e.g. [SWMM][8] or [HEC-RAS][9] models).
+  * Simulation of models with on-the-fly modifications would be possible implementing a mechanism to notify the changes to the network solver.
 
 --
 [1]: http://52north.org/communities/sensorweb/sos/index.html
