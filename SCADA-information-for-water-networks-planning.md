@@ -86,7 +86,6 @@ The latest release of 52°North SOS can be downloaded from this website:
 ### Contents
   * `/src` :                      The source files of this 52°North SOS extension
   * `README` :                    This file
-  * `..\hydrology-core-library` : Core library to manage Hydraulic models
 
 ### Installation
 
