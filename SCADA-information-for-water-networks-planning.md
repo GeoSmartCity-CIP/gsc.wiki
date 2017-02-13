@@ -59,12 +59,6 @@ We can define an entry for an SCADA/Wonderware object type similar to:
 
   Now, only shapefiles are supported as feature sources.
 
-### Work remaining
-It would be possible to implement the notification of alerts about values out of configured limits.
-
-### Current Issues
-No issues found
-
 ### Details
 #### Branches
 The 52°North SOS is a reference implementation of the [OGC Sensor Observation Service specification (version 2.0)][2]. 
