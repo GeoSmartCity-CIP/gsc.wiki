@@ -71,7 +71,7 @@ The overarching objective of the specialized services is to provide common re-us
 
 * Geo crowd-sensing platform. 
  * [wiki](https://github.com/GeoSmartCity-CIP/crowd-sourcing/wiki)
- * [test](http://geo.mapshakers.com:222/websites/gsc-client/test/cs/)
+ <!--* [test](http://geo.mapshakers.com:222/websites/gsc-client/test/cs/)-->
  * [source](https://github.com/GeoSmartCity-CIP/crowd-sourcing/)
 * Field work verification and correction of underground database information. 
  * [wiki](https://github.com/GeoSmartCity-CIP/gsc/wiki/underground-database-information)
@@ -79,7 +79,7 @@ The overarching objective of the specialized services is to provide common re-us
  * [source]
 * Field work orientation through augmented-reality and POIs. 
  * [wiki](https://github.com/GeoSmartCity-CIP/gsc-ar)
- * [test] 
+ <!--* [test] -->
  * [source](https://github.com/GeoSmartCity-CIP/gsc-ar)
 * Tracing of sewage network 
  * [wiki](https://github.com/GeoSmartCity-CIP/gsc/wiki/Tracing-of-sewage-network)
